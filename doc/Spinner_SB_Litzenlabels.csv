@@ -1,0 +1,746 @@
+﻿Von;Nach;Funktion;Drucktext;Status;PDF-Seite;Option / Variante;Prüfhinweis;Bezug Ein/Aus
+1F1:1;X1:4;WT L Ein;1F1:1/X1:4 WT L Ein;Plan;2, 33;;;X1:4
+X1:5;X5:61;WT N;X1:5/X5:61 WT N;Plan;2, 33;;;
+X5:PE;1A1:PE;WT PE 1A1;X5:PE/1A1:PE WT PE 1A1;Plan;2;;;
+1F2:1;6K2:13;Licht L 6K2 Ein;1F2:1/6K2:13 Licht L 6K2 Ein;Plan;3;;;6K2
+6K2:14;X1:6;Licht L X1:6 Ein;6K2:14/X1:6 Licht L X1:6 Ein;Plan;3, 33;;;X1:6
+2F1:1;X1:8;F P Dose L X1:8 Ein;2F1:1/X1:8 F P Dose L X1:8 Ein;Plan;3, 33;;;X1:8
+X1:8;1X1:L;F P Dose L Aus;X1:8/1X1:L F P Dose L Aus;Plan;3, 33;;;X1:8
+X1:7;X1:9;F P Dose N X1:7;X1:7/X1:9 F P Dose N X1:7;Plan;3, 33;;;
+X1:9;1X1:N;F P Dose N 1X1;X1:9/1X1:N F P Dose N 1X1;Plan;3, 33;;;
+1Q2:2;6K1:13;KSS U 6K1 Ein;1Q2:2/6K1:13 KSS U 6K1 Ein;Plan;3;;;6K1
+6K1:14;X1:1;KSS U X1:1 Ein;6K1:14/X1:1 KSS U X1:1 Ein;Plan;3, 33;;;X1:1
+X1:1;1M1:U;KSS U X1:1 Aus;X1:1/1M1:U KSS U X1:1 Aus;Plan;3, 33;;;X1:1
+1Q2:4;6K1:23;KSS V 6K1 Ein;1Q2:4/6K1:23 KSS V 6K1 Ein;Plan;3;;;6K1
+6K1:24;X1:2;KSS V X1:2 Ein;6K1:24/X1:2 KSS V X1:2 Ein;Plan;3, 33;;;X1:2
+X1:2;1M1:V;KSS V X1:2 Aus;X1:2/1M1:V KSS V X1:2 Aus;Plan;3, 33;;;X1:2
+1Q2:6;6K1:33;KSS W 6K1 Ein;1Q2:6/6K1:33 KSS W 6K1 Ein;Plan;3;;;6K1
+6K1:34;X1:3;KSS W X1:3 Ein;6K1:34/X1:3 KSS W X1:3 Ein;Plan;3, 33;;;X1:3
+X1:3;1M1:W;KSS W X1:3 Aus;X1:3/1M1:W KSS W X1:3 Aus;Plan;3, 33;;;X1:3
+5K1:2;5K2:1;Laden L1;5K1:2/5K2:1 Laden L1;Plan;6;;;
+5K1:4;5K2:3;Laden L2;5K1:4/5K2:3 Laden L2;Plan;6;;;
+5K1:6;5K2:5;Laden L3;5K1:6/5K2:5 Laden L3;Plan;6;;;
+X1:PE39;G0:PE;G0 PE;X1:PE39/G0:PE G0 PE;Plan;6;;;
+G0:63;G0:9;FG Impuls;G0:63/G0:9 FG Impuls;Plan;6;;;
+G0:64;G0:9;FG Achsen;G0:64/G0:9 FG Achsen;Plan;6;;;
+G0:72;G0:74;BTB Br.;G0:72/G0:74 BTB Br.;Plan;6;;;
+G0:5;X3.0:B3.0;Temp.;G0:5/X3.0:B3.0 Temp.;Plan;6;;;
+G0:73.2;X3.0:B0.7;BTB;G0:73.2/X3.0:B0.7 BTB;Plan;6;;;
+G0:73.1;XL0.0:B0.5;F P Antr. Stör. Ein;G0:73.1/XL0.0:B0.5 F P Antr. Stör. Ein;Plan;6;;;Panelumsetzer
+X141:4;N12:56;X SW+;X141:4/N12:56 X SW+;Plan;7;;;
+X141:17;N12:14;X SW-;X141:17/N12:14 X SW-;Plan;7;;;
+X141:14;5K1:63;X FG Ein;X141:14/5K1:63 X FG Ein;Plan;7;;;5K1
+5K1:64;N12:65;X FG Aus;5K1:64/N12:65 X FG Aus;Plan;7;;;5K1
+X141:16;N13:56;Z SW+;X141:16/N13:56 Z SW+;Plan;7;;;
+X141:5;N13:14;Z SW-;X141:5/N13:14 Z SW-;Plan;7;;;
+X141:21;N13:9;Z FG Ref;X141:21/N13:9 Z FG Ref;Plan;7;;;
+X141:8;5K1:73;Z FG Ein;X141:8/5K1:73 Z FG Ein;Plan;7;;;5K1
+5K1:74;N13:65;Z FG Aus;5K1:74/N13:65 Z FG Aus;Plan;7;;;5K1
+4Q1:2;4G1:L1;Netzteil L1 Aus;4Q1:2/4G1:L1 Netzteil L1 Aus;Plan;9;;;4Q1
+4Q1:4;4G1:L2;Netzteil L2 Aus;4Q1:4/4G1:L2 Netzteil L2 Aus;Plan;9;;;4Q1
+4Q1:6;4G1:L3;Netzteil L3 Aus;4Q1:6/4G1:L3 Netzteil L3 Aus;Plan;9;;;4Q1
+X1:PE32;4G1:PE;Netzteil PE;X1:PE32/4G1:PE Netzteil PE;Plan;9, 33;;;
+4G1:+;X2:1;Netzteil + Ein;4G1:+/X2:1 Netzteil + Ein;Plan;9, 34;;;X2:1
+X2:1;4F1:2;Netzteil + Aus;X2:1/4F1:2 Netzteil + Aus;Plan;9, 34;;;X2:1
+4F2:1;4A3:3;Last + Aus;4F2:1/4A3:3 Last + Aus;Plan;9;;;4F2
+4G1:-;X2:10;Netzteil 0V;4G1:-/X2:10 Netzteil 0V;Plan;9, 34;;;
+X2:1;4X1:3;Erdtrennkl. X2;X2:1/4X1:3 Erdtrennkl. X2;Plan;9, 34;;;
+4X1:2;X1:PE33;Erdtrennkl. X1;4X1:2/X1:PE33 Erdtrennkl. X1;Plan;9, 33;;;
+4X1:4;X2:10;Erdtrennkl. Aus;4X1:4/X2:10 Erdtrennkl. Aus;Plan;9, 34;;;4X1:4
+4F1:1;X2:2;NC +24V Ein;4F1:1/X2:2 NC +24V Ein;Plan;9, 34;;;X2:2
+X2:2;4A1:1;NC +24V Aus;X2:2/4A1:1 NC +24V Aus;Plan;9, 34;;;X2:2
+X2:2;4A3:1;EA +24V 4A3;X2:2/4A3:1 EA +24V 4A3;Plan;9, 34;;;
+4A1:2;X2:10;NC 0V;4A1:2/X2:10 NC 0V;Plan;9, 34;;;
+4A3:2;X2:10;EA 0V 4A3;4A3:2/X2:10 EA 0V 4A3;Plan;9, 34;;;
+X2:8;A01:L+;SPS +;X2:8/A01:L+ SPS +;Plan;10;;;
+X2:15;A01:N;SPS 0V X2;X2:15/A01:N SPS 0V X2;Plan;10, 34;;;
+5A0.0:A2;X2:11;Not-Aus 0V;5A0.0:A2/X2:11 Not-Aus 0V;Plan;11, 34;;;
+5A0.0:T11;X2:17;Not-Aus K1 5A0.0;5A0.0:T11/X2:17 Not-Aus K1 5A0.0;Plan;11, 34;;;
+X2:18;10K1:13;Not-Aus K1 10K1 Ein;X2:18/10K1:13 Not-Aus K1 10K1 Ein;Plan;11, 34;;;10K1
+10K1:14;10K2:13;Not-Aus K1 10K2 Ein;10K1:14/10K2:13 Not-Aus K1 10K2 Ein;Plan;11;;;10K2
+10K2:14;10K3:13;Not-Aus K1 10K3 Ein;10K2:14/10K3:13 Not-Aus K1 10K3 Ein;Plan;11;;;10K3
+10K3:14;10K4:13;Not-Aus K1 10K4 Ein;10K3:14/10K4:13 Not-Aus K1 10K4 Ein;Plan;11;;;10K4
+10K4:14;X2:19;Not-Aus K1 Aus;10K4:14/X2:19 Not-Aus K1 Aus;Plan;11;;;10K4
+15K3:14;X2:19;Freifahren Aus;15K3:14/X2:19 Freifahren Aus;Plan;11, 34;;;15K3
+X2:20;18X1:D1;Not-Aus Bett Ein;X2:20/18X1:D1 Not-Aus Bett Ein;Plan;11, 34;;;18X1:D1
+5S1.1:12;X2:21;Not-Aus K1 5S1.1;5S1.1:12/X2:21 Not-Aus K1 5S1.1;Plan;11, 34;;;
+X2:21;5S1:11;F P Not-Aus K1 Ein;X2:21/5S1:11 F P Not-Aus K1 Ein;Plan;11, 34;;;5S1
+5S1.1:22;X2:22;Not-Aus K2;5S1.1:22/X2:22 Not-Aus K2;Plan;11, 34;;;
+X2:22;5S1:21;F P Not-Aus K2 Ein;X2:22/5S1:21 F P Not-Aus K2 Ein;Plan;11, 34;;;5S1
+5S1:12;X2:23;F P Not-Aus K1 Aus;5S1:12/X2:23 F P Not-Aus K1 Aus;Plan;11, 34;;;5S1
+X2:23;5A0.0:T12;F P Not-Aus K1 RM Ein;X2:23/5A0.0:T12 F P Not-Aus K1 RM Ein;Plan;11, 34;;;5A0.0
+5S1:22;X2:24;F P Not-Aus K2 Aus;5S1:22/X2:24 F P Not-Aus K2 Aus;Plan;11, 34;;;5S1
+X2:24;5A0.0:T22;F P Not-Aus K2 RM Ein;X2:24/5A0.0:T22 F P Not-Aus K2 RM Ein;Plan;11, 34;;;5A0.0
+5A0.0:T33;5A0.0:T34;PNOZ Br. 5A0.0:T34;5A0.0:T33/5A0.0:T34 PNOZ Br. 5A0.0:T34;Plan;11;;;
+5A0.0:X1;5A0.0:X2;PNOZ Br. 5A0.0:X2;5A0.0:X1/5A0.0:X2 PNOZ Br. 5A0.0:X2;Plan;11;;;
+5A0.0:14;5K1:A1;Ladeschütz;5A0.0:14/5K1:A1 Ladeschütz;Plan;11;;;
+X2:5;5K1.1:15;Ladezeit +;X2:5/5K1.1:15 Ladezeit +;Plan;11, 34;;;
+5K1.1:18;5K1:83;Netzschütz Ein;5K1.1:18/5K1:83 Netzschütz Ein;Plan;11;;;5K1
+5K1:84;5K2:A1;Netzschütz Aus;5K1:84/5K2:A1 Netzschütz Aus;Plan;11;;;5K1
+5K1:A2;X2:12;Ladeschütz 0V;5K1:A2/X2:12 Ladeschütz 0V;Plan;11;;;
+5K1.1:A2;X2:12;Ladezeit 0V;5K1.1:A2/X2:12 Ladezeit 0V;Plan;11;;;
+5K2:A2;X2:12;Netzschütz 0V;5K2:A2/X2:12 Netzschütz 0V;Plan;11;;;
+X2:4;X0:2;F P Steuerung + Ein;X2:4/X0:2 F P Steuerung + Ein;Plan;12, 32, 34;;;X0:2
+X0:2;6H1:X1;F P Steuerung + Aus;X0:2/6H1:X1 F P Steuerung + Aus;Plan;12, 32;;;X0:2
+6H1:X2;X0:1;F P Steuerung 0V 6H1;6H1:X2/X0:1 F P Steuerung 0V 6H1;Plan;12, 32;;;
+X0:1;X2:13;F P Steuerung 0V X2;X0:1/X2:13 F P Steuerung 0V X2;Plan;12, 32, 34;;;
+X0:5;6S1:3;F P KSS-T. Ein;X0:5/6S1:3 F P KSS-T. Ein;Plan;12, 32;;;6S1
+6S1:4;X0:6;F P KSS-T. Aus;6S1:4/X0:6 F P KSS-T. Aus;Plan;12, 32;;;6S1
+6K1:A2;X2:12;KSS 0V;6K1:A2/X2:12 KSS 0V;Plan;12;;;
+X0:3;6S2:4;F P NC-Ein-T. Ein;X0:3/6S2:4 F P NC-Ein-T. Ein;Plan;12, 32;;;6S2
+6S2:3;X0:4;F P NC-Ein-T. Aus;6S2:3/X0:4 F P NC-Ein-T. Aus;Plan;12, 32;;;6S2
+X0:5;X0:7;F P Licht +;X0:5/X0:7 F P Licht +;Plan;12, 32;;;
+X0:7;1S1:3;F P Licht-T. Ein;X0:7/1S1:3 F P Licht-T. Ein;Plan;12, 32;;;1S1
+1S1:4;X0:8;F P Licht-T. Aus;1S1:4/X0:8 F P Licht-T. Aus;Plan;12, 32;;;1S1
+6K2:A2;X2:13;Licht 0V;6K2:A2/X2:13 Licht 0V;Plan;12, 34;;;
+X2:16;X5:6;Ventil 0V X2;X2:16/X5:6 Ventil 0V X2;Plan;12, 34;;;
+15K1:14;X5:35;KSS I X5:35 Ein;15K1:14/X5:35 KSS I X5:35 Ein;Plan;12;;;X5:35
+5A0.0:24;X3.0:B0.0;Not-Aus RM;5A0.0:24/X3.0:B0.0 Not-Aus RM;Plan;13;;;
+7S1.0:4;XS0.0:22;F P NC Start 7S1.0 Aus;7S1.0:4/XS0.0:22 F P NC Start 7S1.0 Aus;Plan;13;;;7S1.0
+XL0.0:B2.5;X2:25;F P NC Start Aus;XL0.0:B2.5/X2:25 F P NC Start Aus;Plan;13, 34;;;Panelumsetzer
+X2:25;X3.0:B0.1;NC Start Aus;X2:25/X3.0:B0.1 NC Start Aus;Plan;13, 34;;;X2:25
+XL0.0:B2.6;X2:26;F P Spannen Aus;XL0.0:B2.6/X2:26 F P Spannen Aus;Plan;13, 34;;;Panelumsetzer
+X2:26;X3.0:B0.2;Spannen Aus;X2:26/X3.0:B0.2 Spannen Aus;Plan;13, 34;;;X2:26
+X5:1;7S1.1:3;NC Start +;X5:1/7S1.1:3 NC Start +;Plan;13;;;
+7S1.1:4;X5:11;NC Start X5:11 Ein;7S1.1:4/X5:11 NC Start X5:11 Ein;Plan;13;;;X5:11
+X5:1;7S2.1:3;Spannen +;X5:1/7S2.1:3 Spannen +;Plan;13;;;
+7S2.1:4;X5:12;Spannen X5:12 Ein;7S2.1:4/X5:12 Spannen X5:12 Ein;Plan;13;;;X5:12
+X5:2;7S3:3;Spannart +;X5:2/7S3:3 Spannart +;Plan;13;;;
+7S3:4;X5:13;Spannart Ein;7S3:4/X5:13 Spannart Ein;Plan;13;;;X5:13
+X5:13;X3.0:B0.3;Spannart Aus;X5:13/X3.0:B0.3 Spannart Aus;Plan;13;;;X5:13
+8S1:4;XS0.0:24;F P Quitt. Aus;8S1:4/XS0.0:24 F P Quitt. Aus;Plan;14;;;8S1
+XL0.0:B2.7;X3.0:B0.4;F P Quittieren Aus;XL0.0:B2.7/X3.0:B0.4 F P Quittieren Aus;Plan;14;;;Panelumsetzer
+8S2:4;XS0.0:27;F P Edit 8S2 Aus;8S2:4/XS0.0:27 F P Edit 8S2 Aus;Plan;14;;;8S2
+XL0.0:B3.2;X3.0:B0.5;F P Edit Aus;XL0.0:B3.2/X3.0:B0.5 F P Edit Aus;Plan;14;;;Panelumsetzer
+1Q2:14;2Q1:13;Sich. RM 2Q1 Ein;1Q2:14/2Q1:13 Sich. RM 2Q1 Ein;Plan;14;;;2Q1
+1F1:24;2F2:23;Sich. RM 2F2 Ein;1F1:24/2F2:23 Sich. RM 2F2 Ein;Plan;14;;;2F2
+2F2:24;2F3:23;Sich. RM 2F3 Ein;2F2:24/2F3:23 Sich. RM 2F3 Ein;Plan;14;;;2F3
+2F3:24;2F4:23;Sich. RM 2F4 Ein;2F3:24/2F4:23 Sich. RM 2F4 Ein;Plan;14;;;2F4
+X5:2;8S3:3;Luftdruck +;X5:2/8S3:3 Luftdruck +;Plan;15;;;
+8S3:4;X5:14;Luftdruck Ein;8S3:4/X5:14 Luftdruck Ein;Plan;15;;;X5:14
+X5:14;X3.0:B1.1;Luftdruck Aus;X5:14/X3.0:B1.1 Luftdruck Aus;Plan;15;;;X5:14
+8S4:4;XS0.0:26;F P Türüberbr. 8S4 Aus;8S4:4/XS0.0:26 F P Türüberbr. 8S4 Aus;Plan;15;;;8S4
+XL0.0:B3.1;X2:28;F P Türüberbr. Aus;XL0.0:B3.1/X2:28 F P Türüberbr. Aus;Plan;15, 34;;;Panelumsetzer
+X2:28;X3.0:B1.2;F P Türüberbr. SPS Ein;X2:28/X3.0:B1.2 F P Türüberbr. SPS Ein;Plan;15, 34;;;X3.0
+X5:3;S24.1:1;Ref X +;X5:3/S24.1:1 Ref X +;Plan;17;;;
+S24.1:2;X5:17;Ref X Ein;S24.1:2/X5:17 Ref X Ein;Plan;17;;;X5:17
+X5:17;X3.0:B1.7;Ref X Aus;X5:17/X3.0:B1.7 Ref X Aus;Plan;17;;;X5:17
+X5:3;S25.1:1;Ref Z +;X5:3/S25.1:1 Ref Z +;Plan;17;;;
+S25.1:2;X5:18;Ref Z Ein;S25.1:2/X5:18 Ref Z Ein;Plan;17;;;X5:18
+X5:18;X3.0:B2.0;Ref Z Aus;X5:18/X3.0:B2.0 Ref Z Aus;Plan;17;;;X5:18
+X5:3;S21:1;Ende +X +;X5:3/S21:1 Ende +X +;Plan;17;;;
+S21:2;X5:19;Ende +X Ein;S21:2/X5:19 Ende +X Ein;Plan;17;;;X5:19
+X5:19;X3.0:B2.1;Ende +X X5:19 X3.0 Aus;X5:19/X3.0:B2.1 Ende +X X5:19 X3.0 Aus;Plan;17;;;X5:19
+X5:3;S20:1;Ende -X +;X5:3/S20:1 Ende -X +;Plan;17;;;
+S20:2;X5:20;Ende -X Ein;S20:2/X5:20 Ende -X Ein;Plan;17;;;X5:20
+X5:20;X3.0:B2.2;Ende -X X5:20 X3.0 Aus;X5:20/X3.0:B2.2 Ende -X X5:20 X3.0 Aus;Plan;17;;;X5:20
+X5:3;S23:1;Ende +Z +;X5:3/S23:1 Ende +Z +;Plan;17;;;
+S23:2;X5:21;Ende +Z X5:21 Ein;S23:2/X5:21 Ende +Z X5:21 Ein;Plan;17;;;X5:21
+X5:3;S22:1;Ende -Z +;X5:3/S22:1 Ende -Z +;Plan;17;;;
+S22:2;X5:23;Ende -Z Ein;S22:2/X5:23 Ende -Z Ein;Plan;17;;;X5:23
+X5:23;X3.0:B2.4;Ende -Z X5:23 X3.0 Aus;X5:23/X3.0:B2.4 Ende -Z X5:23 X3.0 Aus;Plan;17;;;X5:23
+X2:6;X3.0:B2.7;24V RM X3.0:B2.7;X2:6/X3.0:B2.7 24V RM X3.0:B2.7;Plan;17, 34;;;
+X2:7;12B1.0:C;Vorschub +;X2:7/12B1.0:C Vorschub +;Plan;20, 34;;;
+12B1.0:1;X3.1:B1.0;Vorschub 1;12B1.0:1/X3.1:B1.0 Vorschub 1;Plan;20;;;
+12B1.0:2;X3.1:B1.1;Vorschub 2;12B1.0:2/X3.1:B1.1 Vorschub 2;Plan;20;;;
+12B1.0:4;X3.1:B1.2;Vorschub 4;12B1.0:4/X3.1:B1.2 Vorschub 4;Plan;20;;;
+12B1.0:8;X3.1:B1.3;Vorschub 8;12B1.0:8/X3.1:B1.3 Vorschub 8;Plan;20;;;
+12B1.0:16;X3.1:B1.4;Vorschub 16;12B1.0:16/X3.1:B1.4 Vorschub 16;Plan;20;;;
+X4.0:B0.0;XL0.0:B0.1;F P Zykl.Stop Ein;X4.0:B0.0/XL0.0:B0.1 F P Zykl.Stop Ein;Plan;21;;;Panelumsetzer
+XS0.0:2;13H1:X1;F P Zykl.Stop Aus;XS0.0:2/13H1:X1 F P Zykl.Stop Aus;Plan;21;;;Panelumsetzer
+13H1:X2;X0:1;F P Zykl.Stop 0V;13H1:X2/X0:1 F P Zykl.Stop 0V;Plan;21, 32;;;
+X4.0:B0.1;XL0.0:B0.0;F P Zykl.Start Ein;X4.0:B0.1/XL0.0:B0.0 F P Zykl.Start Ein;Plan;21;;;Panelumsetzer
+XS0.0:1;13H2:X1;F P Zykl.Start Aus;XS0.0:1/13H2:X1 F P Zykl.Start Aus;Plan;21;;;Panelumsetzer
+X4.0:B0.4;XL0.0:B0.2;F P Gespannt Ein;X4.0:B0.4/XL0.0:B0.2 F P Gespannt Ein;Plan;21;;;Panelumsetzer
+XS0.0:3;13H5:X1;F P Gespannt Aus;XS0.0:3/13H5:X1 F P Gespannt Aus;Plan;21;;;Panelumsetzer
+X4.0:B1.0;X5:37;Spann vor Ein;X4.0:B1.0/X5:37 Spann vor Ein;Plan;22;;;X5:37
+X4.0:B1.1;X5:38;Spann zurück Ein;X4.0:B1.1/X5:38 Spann zurück Ein;Plan;22;;;X5:38
+X4.0:B1.6;14K1:A1;Schmieren 14K1 Ein;X4.0:B1.6/14K1:A1 Schmieren 14K1 Ein;Plan;22;;;14K1
+14K1:A2;X2:13;Schmieren 0V X2;14K1:A2/X2:13 Schmieren 0V X2;Plan;22;;;
+X2:8;14K1:13;Schmier +;X2:8/14K1:13 Schmier +;Plan;22, 34;;;
+14K1:14;X5:43;Schmieren X5:43 Ein;14K1:14/X5:43 Schmieren X5:43 Ein;Plan;22;;;X5:43
+X4.0:B2.1;15K1:A1;KSS I 15K1 Ein;X4.0:B2.1/15K1:A1 KSS I 15K1 Ein;Plan;23;;;15K1
+15K1:A2;X2:13;KSS I 0V X2;15K1:A2/X2:13 KSS I 0V X2;Plan;23;;;
+X4.0:B2.3;15K3:A1;Freifahren 15K3 15K3:A1 Ein;X4.0:B2.3/15K3:A1 Freifahren 15K3 15K3:A1 Ein;Plan;23;;;15K3
+15K3:A2;X2:13;Freifahren 0V;15K3:A2/X2:13 Freifahren 0V;Plan;23;;;
+X4.0:B2.7;XL0.0:B0.3;F P Störung Ein;X4.0:B2.7/XL0.0:B0.3 F P Störung Ein;Plan;24;;;Panelumsetzer
+XS0.0:4;16H1:X1;F P Störung Aus;XS0.0:4/16H1:X1 F P Störung Aus;Plan;24;;;Panelumsetzer
+XS0.0:5;16H2:X1;F P Antr.-LED Aus;XS0.0:5/16H2:X1 F P Antr.-LED Aus;Plan;24;;;Panelumsetzer
+XS0.0:6;16H3:X1;F P Antr. Stör. Aus;XS0.0:6/16H3:X1 F P Antr. Stör. Aus;Plan;24;;;Panelumsetzer
+X4.0:B3.7;XL0.0:B0.7;F P Tür offen Ein;X4.0:B3.7/XL0.0:B0.7 F P Tür offen Ein;Plan;25;;;Panelumsetzer
+XS0.0:8;17H1:X1;F P Tür offen Aus;XS0.0:8/17H1:X1 F P Tür offen Aus;Plan;25;;;Panelumsetzer
+2F3:1;X1:10;El.I L Aus;2F3:1/X1:10 El.I L Aus;Option;4, 33;3;;2F3
+X1:9;X1:11;El.I N;X1:9/X1:11 El.I N;Option;4, 33;3;;
+13K1:14;X1:12;HF M70/71 X1:12 Ein;13K1:14/X1:12 HF M70/71 X1:12 Ein;Option;4, 33;3;;X1:12
+X1:12;2X1:1;HF M70/71 X1:12 Aus;X1:12/2X1:1 HF M70/71 X1:12 Aus;Option;4, 33;3;;X1:12
+13K1:11;X1:13;HF M70/71 X1:13 Ein;13K1:11/X1:13 HF M70/71 X1:13 Ein;Option;4, 33;3;;X1:13
+X1:13;2X1:2;HF M70/71 X1:13 Aus;X1:13/2X1:2 HF M70/71 X1:13 Aus;Option;4, 33;3;;X1:13
+13K1:21;X1:14;HF M70/71 X1:14 Ein;13K1:21/X1:14 HF M70/71 X1:14 Ein;Option;4, 33;3;;X1:14
+X1:14;2X1:3;HF M70/71 X1:14 Aus;X1:14/2X1:3 HF M70/71 X1:14 Aus;Option;4, 33;3;;X1:14
+13K1:22;X1:15;HF M70/71 X1:15 Ein;13K1:22/X1:15 HF M70/71 X1:15 Ein;Option;4, 33;3;;X1:15
+X1:15;2X1:4;HF M70/71 X1:15 Aus;X1:15/2X1:4 HF M70/71 X1:15 Aus;Option;4, 33;3;;X1:15
+2F2:1;13K2:13;El.II L 13K2 Ein;2F2:1/13K2:13 El.II L 13K2 Ein;Option;4;4;;13K2
+13K2:14;X1:16;El.II L X1:16 Ein;13K2:14/X1:16 El.II L X1:16 Ein;Option;4, 33;4;;X1:16
+X1:16;2X2:A3;El.II L Aus;X1:16/2X2:A3 El.II L Aus;Option;4, 33;4;;X1:16
+X1:11;X1:17;El.II N X1:11;X1:11/X1:17 El.II N X1:11;Option;4, 33;4;;
+X1:17;2X2:C2;El.II N 2X2;X1:17/2X2:C2 El.II N 2X2;Option;4, 33;4;;
+2F4:1;X1:18;EXE L X1:18 Ein;2F4:1/X1:18 EXE L X1:18 Ein;Option;5, 33;EXE;;X1:18
+X1:17;X1:19;EXE N X1:17;X1:17/X1:19 EXE N X1:17;Option;5, 33;EXE;;
+X1:PE31;2A1:PE;EXE PE 2A1;X1:PE31/2A1:PE EXE PE 2A1;Option;5;EXE;;
+2Q1:2;X1:20;Stange L1 X1:20 Ein;2Q1:2/X1:20 Stange L1 X1:20 Ein;Option;5, 33;5;;X1:20
+X1:20;2X4:A1;Stange L1 2X4:A1 Ein;X1:20/2X4:A1 Stange L1 2X4:A1 Ein;Option;5, 33;5;;2X4:A1
+2Q1:4;X1:21;Stange L2 X1:21 Ein;2Q1:4/X1:21 Stange L2 X1:21 Ein;Option;5, 33;5;;X1:21
+X1:21;2X4:A2;Stange L2 2X4:A2 Ein;X1:21/2X4:A2 Stange L2 2X4:A2 Ein;Option;5, 33;5;;2X4:A2
+2Q1:6;X1:22;Stange L3 X1:22 Ein;2Q1:6/X1:22 Stange L3 X1:22 Ein;Option;5, 33;5;;X1:22
+X1:22;2X4:A3;Stange L3 2X4:A3 Ein;X1:22/2X4:A3 Stange L3 2X4:A3 Ein;Option;5, 33;5;;2X4:A3
+X1:PE31;2X4:PE;Stange PE X1;X1:PE31/2X4:PE Stange PE X1;Option;5, 33;5;;
+X2:17;2X4:C2;Not-Aus Stg. 2X4:C2;X2:17/2X4:C2 Not-Aus Stg. 2X4:C2;Option;5, 34;5;;
+X2:18;2X4:C3;Not-Aus Stg. 2X4:C3;X2:18/2X4:C3 Not-Aus Stg. 2X4:C3;Option;5, 34;5;;
+2X4:C1;2S3:3;Stange Auto 2S3 Ein;2X4:C1/2S3:3 Stange Auto 2S3 Ein;Option;5;5;;2S3
+2S3:4;2X4:C4;Stange Auto 2X4:C4 Ein;2S3:4/2X4:C4 Stange Auto 2X4:C4 Ein;Option;5;5;;2X4:C4
+X2:6;15K4:13;Stange Befehl Ein;X2:6/15K4:13 Stange Befehl Ein;Option;5, 34;5;;15K4
+15K4:14;2X4:B5;Stange Befehl Aus;15K4:14/2X4:B5 Stange Befehl Aus;Option;5;5;;15K4
+X2:10;2X4:B4;Stange 0V X2;X2:10/2X4:B4 Stange 0V X2;Option;5, 34;5;;
+2Q2:2;6K3:1;Späne U 6K3 Ein;2Q2:2/6K3:1 Späne U 6K3 Ein;Option;5;11;;6K3
+6K3:2;2X5:1;Späne U 2X5:1 Ein;6K3:2/2X5:1 Späne U 2X5:1 Ein;Option;5;11;;2X5:1
+2X5:1;2S1:2;Späne U 2X5:1 Aus;2X5:1/2S1:2 Späne U 2X5:1 Aus;Option;5;11;;2X5:1
+2S1:5;2M3:U;Späne U 2S1 Aus;2S1:5/2M3:U Späne U 2S1 Aus;Option;5;11;;2S1
+2Q2:4;6K3:3;Späne V 6K3 Ein;2Q2:4/6K3:3 Späne V 6K3 Ein;Option;5;11;;6K3
+6K3:4;2X5:2;Späne V 2X5:2 Ein;6K3:4/2X5:2 Späne V 2X5:2 Ein;Option;5;11;;2X5:2
+2X5:2;2S1:6;Späne V 2X5:2 Aus;2X5:2/2S1:6 Späne V 2X5:2 Aus;Option;5;11;;2X5:2
+2S1:7;2M3:V;Späne V 2S1 Aus;2S1:7/2M3:V Späne V 2S1 Aus;Option;5;11;;2S1
+2Q2:6;6K3:5;Späne W 6K3 Ein;2Q2:6/6K3:5 Späne W 6K3 Ein;Option;5;11;;6K3
+6K3:6;2X5:3;Späne W 2X5:3 Ein;6K3:6/2X5:3 Späne W 2X5:3 Ein;Option;5;11;;2X5:3
+2X5:3;2S1:9;Späne W 2X5:3 Aus;2X5:3/2S1:9 Späne W 2X5:3 Aus;Option;5;11;;2X5:3
+2S1:10;2M3:W;Späne W 2S1 Aus;2S1:10/2M3:W Späne W 2S1 Aus;Option;5;11;;2S1
+2X5:PE;2M3:PE;Späne PE 2M3;2X5:PE/2M3:PE Späne PE 2M3;Option;5;11;;
+X5:33;15K5:21;Sp FG X5:33 Aus;X5:33/15K5:21 Sp FG X5:33 Aus;Option;7;1;;X5:33
+15K5:22;X5:32;Sp FG X5:32 15K5 Ein;15K5:22/X5:32 Sp FG X5:32 15K5 Ein;Option;7;1;;X5:32
+X1:PE27;3X1:PE;WZ PE X1;X1:PE27/3X1:PE WZ PE X1;Option;8, 33;12;;
+3X1:PE;3M6:PE;WZ PE 3M6;3X1:PE/3M6:PE WZ PE 3M6;Option;8;12;;
+3X1:C1;3M6:U;WZ U Aus;3X1:C1/3M6:U WZ U Aus;Option;8;12;;3X1:C1
+3X1:C3;3M6:V;WZ V Aus;3X1:C3/3M6:V WZ V Aus;Option;8;12;;3X1:C3
+3X1:C5;3M6:W;WZ W Aus;3X1:C5/3M6:W WZ W Aus;Option;8;12;;3X1:C5
+Servo2-X141:12;N22:56;C SW+;Servo2-X141:12/N22:56 C SW+;Option;8;C-Achse;;
+Servo2-X141:25;N22:14;C SW-;Servo2-X141:25/N22:14 C SW-;Option;8;C-Achse;;
+Servo2-X141:9;N22:9;C FG Ref;Servo2-X141:9/N22:9 C FG Ref;Option;8;C-Achse;;
+Servo2-X141:22;N22:65;C FG;Servo2-X141:22/N22:65 C FG;Option;8;C-Achse;;
+X0:7;X0:11;F P Späne +;X0:7/X0:11 F P Späne +;Option;12, 32;11;;
+X0:11;6S3:3;F P Späne-T. Ein;X0:11/6S3:3 F P Späne-T. Ein;Option;12, 32;11;;6S3
+6S3:4;X0:12;F P Späne-T. Aus;6S3:4/X0:12 F P Späne-T. Aus;Option;12, 32;11;;6S3
+15K5:14;X5:34;Index X5:34 Ein;15K5:14/X5:34 Index X5:34 Ein;Option;12;1;;X5:34
+15K2:14;X5:36;Spülen X5:36 Ein;15K2:14/X5:36 Spülen X5:36 Ein;Option;12;2;;X5:36
+X5:1;7S2.2:3;Fuß +;X5:1/7S2.2:3 Fuß +;Option;13;Fußtaster;;
+7S2.2:4;X5:12;Fuß Spann.;7S2.2:4/X5:12 Fuß Spann.;Option;13;Fußtaster;;
+X2:7;13K3:11;Zähler +;X2:7/13K3:11 Zähler +;Option;16, 34;13;;
+13K3:14;9A1:1;Zählimpuls;13K3:14/9A1:1 Zählimpuls;Option;16;13;;
+9A1:2;X2:14;Zähler 0V;9A1:2/X2:14 Zähler 0V;Option;16, 34;13;;
+X2:6;9A1:20;Zähler RM +;X2:6/9A1:20 Zähler RM +;Option;16, 34;13;;
+9A1:21;X3.0:B1.4;Stückzahl RM;9A1:21/X3.0:B1.4 Stückzahl RM;Option;16;13;;
+X5:21;S23.1:1;Ende +Z X5:21 Aus;X5:21/S23.1:1 Ende +Z X5:21 Aus;Option;17;6;;X5:21
+S23.1:2;X5:22;Ende +Z X5:22 Ein;S23.1:2/X5:22 Ende +Z X5:22 Ein;Option;17;6;;X5:22
+2X4:B3;X5:24;Stangenende 2X4:B3 Aus;2X4:B3/X5:24 Stangenende 2X4:B3 Aus;Option;17;5;;2X4:B3
+X5:24;X3.0:B2.5;Stangenende X5:24 Aus;X5:24/X3.0:B2.5 Stangenende X5:24 Aus;Option;17;5;;X5:24
+2X4:C4;X5:25;Stange Auto 2X4:C4 Aus;2X4:C4/X5:25 Stange Auto 2X4:C4 Aus;Option;17;5;;2X4:C4
+X5:25;X3.0:B2.6;Stange Auto X5:25 Aus;X5:25/X3.0:B2.6 Stange Auto X5:25 Aus;Option;17;5;;X5:25
+X5:5;11S2:3;Reitst. vorn +;X5:5/11S2:3 Reitst. vorn +;Option;18;6;;
+11S2:4;X5:26;Reitst. vorn Ein;11S2:4/X5:26 Reitst. vorn Ein;Option;18;6;;X5:26
+X5:26;X3.0:B3.4;Reitst. vorn Aus;X5:26/X3.0:B3.4 Reitst. vorn Aus;Option;18;6;;X5:26
+X5:5;11S3:3;Reitst. hint. +;X5:5/11S3:3 Reitst. hint. +;Option;18;6;;
+11S3:4;X5:27;Reitst. hint. Ein;11S3:4/X5:27 Reitst. hint. Ein;Option;18;6;;X5:27
+X5:27;X3.0:B3.5;Reitst. hint. Aus;X5:27/X3.0:B3.5 Reitst. hint. Aus;Option;18;6;;X5:27
+X5:5;11S4:3;Index RM +;X5:5/11S4:3 Index RM +;Option;18;1;;
+11S4:4;X5:28;Index RM Ein;11S4:4/X5:28 Index RM Ein;Option;18;1;;X5:28
+X5:28;X3.0:B3.6;Index RM Aus;X5:28/X3.0:B3.6 Index RM Aus;Option;18;1;;X5:28
+X5:5;11S5:3;M74 RM +;X5:5/11S5:3 M74 RM +;Option;18;M74;;
+11S5:4;X5:29;M74 RM Ein;11S5:4/X5:29 M74 RM Ein;Option;18;M74;;X5:29
+X5:29;X3.0:B3.7;M74 RM Aus;X5:29/X3.0:B3.7 M74 RM Aus;Option;18;M74;;X5:29
+X4.0:B0.2;13K3:A1;Zählimp.;X4.0:B0.2/13K3:A1 Zählimp.;Option;21;13;;
+X4.0:B0.6;13K1:A1;El.I;X4.0:B0.6/13K1:A1 El.I;Option;21;3;;
+13K1:A2;X2:13;El.I 0V;13K1:A2/X2:13 El.I 0V;Option;21;3;;
+X4.0:B0.7;13K2:A1;El.II;X4.0:B0.7/13K2:A1 El.II;Option;21;4;;
+13K2:A2;X2:13;El.II 0V;13K2:A2/X2:13 El.II 0V;Option;21;4;;
+X4.0:B1.2;X5:39;Luft 1 Ein;X4.0:B1.2/X5:39 Luft 1 Ein;Option;22;9;;X5:39
+X4.0:B1.3;X5:40;Luft 2 Ein;X4.0:B1.3/X5:40 Luft 2 Ein;Option;22;9;;X5:40
+X4.0:B1.4;X5:41;Luft 3 Ein;X4.0:B1.4/X5:41 Luft 3 Ein;Option;22;9;;X5:41
+X4.0:B1.5;X5:42;Luft 4 Ein;X4.0:B1.5/X5:42 Luft 4 Ein;Option;22;9;;X5:42
+X4.0:B1.7;X5:44;Reitst. vor Ein;X4.0:B1.7/X5:44 Reitst. vor Ein;Option;23;6;;X5:44
+X4.0:B2.0;X5:45;Reitst. rück Ein;X4.0:B2.0/X5:45 Reitst. rück Ein;Option;23;6;;X5:45
+X4.0:B2.2;15K2:A1;Spülen 15K2 Ein;X4.0:B2.2/15K2:A1 Spülen 15K2 Ein;Option;23;2;;15K2
+15K2:A2;X2:13;Spülen 0V X2;15K2:A2/X2:13 Spülen 0V X2;Option;23;2;;
+15K4:A2;X2:13;Stange Ein 0V;15K4:A2/X2:13 Stange Ein 0V;Option;23;5;;
+X4.0:B2.5;15K5:A1;Index 15K5 Ein;X4.0:B2.5/15K5:A1 Index 15K5 Ein;Option;23;1;;15K5
+15K5:A2;X2:13;Index 0V X2;15K5:A2/X2:13 Index 0V X2;Option;23;1;;
+X2:29;XL0.0:B0.6;F P Stange-LED Ein;X2:29/XL0.0:B0.6 F P Stange-LED Ein;Option;23, 34;5;;Panelumsetzer
+XS0.0:7;15H1:X1;F P Stange-LED Aus;XS0.0:7/15H1:X1 F P Stange-LED Aus;Option;23;5;;Panelumsetzer
+X4.0:B2.6;16K1:A1;Automatik;X4.0:B2.6/16K1:A1 Automatik;Option;24;Automatik;;
+X4.1:B0.0;AG100:E0/4;BCD 1;X4.1:B0.0/AG100:E0/4 BCD 1;Option;30;12;;
+X4.1:B0.1;AG100:E0/6;BCD 2;X4.1:B0.1/AG100:E0/6 BCD 2;Option;30;12;;
+X4.1:B0.2;AG100:E0/8;BCD 4;X4.1:B0.2/AG100:E0/8 BCD 4;Option;30;12;;
+X4.1:B0.3;AG100:E0/10;BCD 8;X4.1:B0.3/AG100:E0/10 BCD 8;Option;30;12;;
+X4.1:B1.0;AG100:E2/4;BCD Low neu;X4.1:B1.0/AG100:E2/4 BCD Low neu;Option;31;12;;
+X4.1:B1.1;AG100:E2/6;BCD High neu;X4.1:B1.1/AG100:E2/6 BCD High neu;Option;31;12;;
+X4.1:B1.2;AG100:E2/8;WZ rechts;X4.1:B1.2/AG100:E2/8 WZ rechts;Option;31;12;;
+X4.1:B1.3;AG100:E2/10;WZ links;X4.1:B1.3/AG100:E2/10 WZ links;Option;31;12;;
+X4.1:B1.4;20K1:A1;WZ FG 20K1 20K1:A1 Ein;X4.1:B1.4/20K1:A1 WZ FG 20K1 20K1:A1 Ein;Option;31;12;;20K1
+20K1:A2;X2:13;WZ FG 0V;20K1:A2/X2:13 WZ FG 0V;Option;31;12;;
+X2:6;X5:4;Stangenende + X5:4 Ein;X2:6/X5:4 Stangenende + X5:4 Ein;Option;34;5;;X5:4
+X0:L1;1F0:L1-ein;Netz L1 1F0 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;1F0
+1F0:L1-aus;Q1:1;Netz L1 Q1 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;Q1
+Q1:2;Pot.1L1;Netz L1 Aus;;Prüfen;2;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;Q1
+X0:L2;1F0:L2-ein;Netz L2 1F0 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;1F0
+1F0:L2-aus;Q1:3;Netz L2 Q1 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;Q1
+Q1:4;Pot.1L2;Netz L2 Aus;;Prüfen;2;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;Q1
+X0:L3;1F0:L3-ein;Netz L3 1F0 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;1F0
+1F0:L3-aus;Q1:5;Netz L3 Q1 Ein;;Prüfen;2;;Sicherungspol laut Lage, Anschlussnummer fehlt;Q1
+Q1:6;Pot.1L3;Netz L3 Aus;;Prüfen;2;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;Q1
+X0:N;X1:N;Netz N;;Prüfen;2, 32, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X0:PE;X1:PE;Netz PE;;Prüfen;2, 32, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X1:4;X5:60;WT L X1:4 X5:60 Aus;;Prüfen;2;;Bl. 1.1 handschriftlich geändert, Klemmenliste nennt X5:62;X1:4
+X1:N;X1:5;WT N X1:N;;Prüfen;2, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X1:PE;X5:PE;WT PE X1;;Prüfen;2, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X5:60;1A1:L;WT L X5:60 Aus;;Prüfen;2;;Anschluss am Wärmetauscher funktional bezeichnet;X5:60
+X5:61;1A1:N;WT N 1A1;;Prüfen;2;;Anschluss am Wärmetauscher funktional bezeichnet;
+X1:4;1P1:L;Betr.h L;;Prüfen;2, 33;;Zähleranschluss ohne Nummer;
+X1:N;1P1:N;Betr.h N;;Prüfen;2, 33;;Zähleranschluss ohne Nummer;
+Pot.1L2;1F1:2;WT Einspeis.;;Prüfen;2;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+Q1:5;Pot.2L3;L3 vor HS;;Prüfen;2;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X1:4;X1:4 (weitere);WT Verteil.;;Prüfen;2;;Mehrere gleich nummerierte, gebrückte Klemmen. Brückenform vor Ort prüfen;
+Pot.2L3;1F2:2;Licht L 1F2 Ein;;Prüfen;3;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;1F2
+X1:6;1H1:L;Licht L Aus;;Prüfen;3, 33;;Leuchtenanschluss ohne Nummer;X1:6
+X1:N;X1:7;Licht N X1:N;;Prüfen;3, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X1:7;1H1:N;Licht N 1H1;;Prüfen;3, 33;;Leuchtenanschluss ohne Nummer;
+X1:PE;1H1:PE;Licht PE;;Prüfen;3;;Klemmenliste ohne Gerätebezeichnung beim PE;
+Pot.2L3;2F1:2;F P Dose L 2F1 Ein;;Prüfen;3;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2F1
+X1:PE;1X1:PE;F P Dose PE;;Prüfen;3, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X1:PE;1M1:PE;KSS PE;;Prüfen;3, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+Pot.1L1;1Q2:1;KSS U 1Q2 Ein;;Prüfen;3;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;1Q2
+6K1:14;1RC1:U;KSS U 6K1 Aus;;Prüfen;3;;RC-Abgriff, Anschlussnummer und Abzweigpunkt prüfen;6K1
+Pot.1L2;1Q2:3;KSS V 1Q2 Ein;;Prüfen;3;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;1Q2
+6K1:24;1RC1:V;KSS V 6K1 Aus;;Prüfen;3;;RC-Abgriff, Anschlussnummer und Abzweigpunkt prüfen;6K1
+Pot.1L3;1Q2:5;KSS W 1Q2 Ein;;Prüfen;3;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;1Q2
+6K1:34;1RC1:W;KSS W 6K1 Aus;;Prüfen;3;;RC-Abgriff, Anschlussnummer und Abzweigpunkt prüfen;6K1
+PE-Verteilung;Maschinenbett:PE;PE Maschinenbett;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Trafo:PE;PE Trafo;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Trafoplatte:PE;PE Trafoplatte;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Schaltschranktür:PE;PE Schaltschranktür;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Widerstandsplatte:PE;PE Widerstandsplatte;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Schaltschrank:PE;PE Schaltschrank;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;LSC-Montagerahmen:PE;PE LSC-Montagerahmen;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Regler:PE;PE Regler;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Rückwand:PE;PE Rückwand;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Steuerung:PE;PE Steuerung;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Panel:PE;F P PE;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Trennklemme:PE;PE Trennklemme;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;Revolver:PE;PE Revolver;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;CPU100:PE;PE CPU100;;Prüfen;3;;PE-Liste ohne eindeutiges Klemmenpaar;
+PE-Verteilung;PE-Ziel unleserlich;PE PE-Ziel unleserlich;;Prüfen;3;;Handschriftlicher PE-Eintrag unter Revolver auf PDF 3, Gerätebezeichnung vor Ort prüfen;
+Pot.1L2;2F3:2;El.I L Ein;;Prüfen;4;3;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2F3
+X1:PE;2X1:PE;HF PE 2X1;;Prüfen;4, 33;3;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+Pot.1L1;2F2:2;El.II L 2F2 Ein;;Prüfen;4;4;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2F2
+X1:PE;2X2:PE;El.II PE;;Prüfen;4, 33;4;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+Pot.1L1;2Q1.1:1;El.III L1;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+2Q1.1:2;13K0:14;El.III 13K0:14;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:13;2X3:A1;El.III 2X3:A1;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:13;2RC1:L1;El.III RC 2RC1:L1;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+Pot.1L2;2Q1.1:3;El.III L2;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+2Q1.1:4;13K0:34;El.III 13K0:34;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:33;2X3:A2;El.III 2X3:A2;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:33;2RC1:L2;El.III RC 2RC1:L2;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+Pot.1L3;2Q1.1:5;El.III L3;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+2Q1.1:6;13K0:44;El.III 13K0:44;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:43;2X3:A3;El.III 2X3:A3;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+13K0:43;2RC1:L3;El.III RC 2RC1:L3;;Prüfen;4;8;Zweig auf Blatt 2.0 durchgestrichen;
+X1:PE31;2X3:PE;El.III PE;;Prüfen;4, 33;8;Zweig auf Blatt 2.0 durchgestrichen;
+2X1:2;2X1:3;HF Kontakt;;Prüfen;4;3;Steckerseitige Verbindung, Ausführung prüfen;
+X1:10;HF-Spindel:?;HF L;;Prüfen;4;3;"Offenes Leitungsende im Plan; Zuordnung am Gerät prüfen";
+X1:11;HF-Spindel:?;HF N;;Prüfen;4;3;"Offenes Leitungsende im Plan; Zuordnung am Gerät prüfen";
+X1:PE;HF-Spindel:?;HF PE HF-Spindel;;Prüfen;4;3;"Offenes Leitungsende im Plan; Zuordnung am Gerät prüfen";
+Pot.1L3;2F4:2;EXE L 2F4 Ein;;Prüfen;5;EXE;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2F4
+X1:18;2A1:L;EXE L Aus;;Prüfen;5, 33;EXE;Anschluss am Messsystem ohne Nummer;X1:18
+X1:19;2A1:N;EXE N 2A1;;Prüfen;5, 33;EXE;Anschluss am Messsystem ohne Nummer;
+Pot.1L1;2Q1:1;Stange L1 2Q1 Ein;;Prüfen;5;5;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q1
+2X4:A1;Stangenmotor:U;Stange L1 Aus;;Prüfen;5;5;Motor ohne Betriebsmittelkennzeichen;2X4:A1
+Pot.1L2;2Q1:3;Stange L2 2Q1 Ein;;Prüfen;5;5;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q1
+2X4:A2;Stangenmotor:V;Stange L2 Aus;;Prüfen;5;5;Motor ohne Betriebsmittelkennzeichen;2X4:A2
+Pot.1L3;2Q1:5;Stange L3 2Q1 Ein;;Prüfen;5;5;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q1
+2X4:A3;Stangenmotor:W;Stange L3 Aus;;Prüfen;5;5;Motor ohne Betriebsmittelkennzeichen;2X4:A3
+2X4:PE;Stangenmotor:PE;Stange PE Stangenmotor;;Prüfen;5;5;Motor ohne Betriebsmittelkennzeichen;
+X5:4;2X4:B2;Stangenende + 2X4:B2 Ein;;Prüfen;5;5;Schalteranschluss ohne Nummer;2X4:B2
+2X4:B2;2S2:ein;Stangenende + Aus;;Prüfen;5;5;Schalteranschluss ohne Nummer;2X4:B2
+2S2:aus;2X4:B3;Stangenende Ein;;Prüfen;5;5;Schalteranschluss ohne Nummer;2X4:B3
+Pot.1L1;2Q2:1;Späne U 2Q2 Ein;;Prüfen;5;11;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q2
+6K3:2;2RC2:U;Späne RC 2RC2:U;;Prüfen;5;11;RC-Anschluss und Abzweigpunkt prüfen;
+Pot.1L2;2Q2:3;Späne V 2Q2 Ein;;Prüfen;5;11;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q2
+6K3:4;2RC2:V;Späne RC 2RC2:V;;Prüfen;5;11;RC-Anschluss und Abzweigpunkt prüfen;
+Pot.1L3;2Q2:5;Späne W 2Q2 Ein;;Prüfen;5;11;Potential im Plan, physische Gegenklemme vor Ort bestimmen;2Q2
+6K3:6;2RC2:W;Späne RC 2RC2:W;;Prüfen;5;11;RC-Anschluss und Abzweigpunkt prüfen;
+X1:PE38;2X5:PE;Späne PE X1;;Prüfen;5, 33;11;Klemmenplan mit handschriftlichem Kreuz;
+2X4:B2;2X4:C1;Stange +;;Prüfen;5;5;Gemeinsamer Abzweig dargestellt, genaue Führung prüfen;
+2X4:B4;Druckbefehl:0V;Stange 0V Druckbefehl;;Prüfen;5;5;Betriebsmittel und Pin am Druckbefehl fehlen;
+2X4:B5;Druckbefehl:+;Stange Ein Druckbefehl;;Prüfen;5;5;Betriebsmittel und Pin am Druckbefehl fehlen;
+2S1:Umkehrkontakte;2S1:?;Späne wenden;;Prüfen;5;11;"Umschaltzweig mit unnummerierten Kontakten; jede Ader vor Ort aufnehmen";
+Pot.1L1;3F1:L1-ein;Antrieb L1 Ein;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+3F1:L1-aus;5K1:1;Antrieb L1 Aus;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+5K2:2;T1:prim-L1;Trafo L1;;Prüfen;6;;Trafoklemme ohne Nummer;
+T1:sek-U;G0:U;165V U;;Prüfen;6;;Trafoklemme ohne Nummer;
+5K2:1;R4.1:ein;Ladewid. R4.1:ein;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+5K2:2;R4.1:aus;Ladewid. R4.1:aus;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+Pot.1L2;3F1:L2-ein;Antrieb L2 Ein;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+3F1:L2-aus;5K1:3;Antrieb L2 Aus;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+5K2:4;T1:prim-L2;Trafo L2;;Prüfen;6;;Trafoklemme ohne Nummer;
+T1:sek-V;G0:V;165V V;;Prüfen;6;;Trafoklemme ohne Nummer;
+5K2:3;R4.2:ein;Ladewid. R4.2:ein;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+5K2:4;R4.2:aus;Ladewid. R4.2:aus;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+Pot.1L3;3F1:L3-ein;Antrieb L3 Ein;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+3F1:L3-aus;5K1:5;Antrieb L3 Aus;;Prüfen;6;;Sicherungspol nach Lage, Pin fehlt;3F1
+5K2:6;T1:prim-L3;Trafo L3;;Prüfen;6;;Trafoklemme ohne Nummer;
+T1:sek-W;G0:W;165V W;;Prüfen;6;;Trafoklemme ohne Nummer;
+5K2:5;R4.3:ein;Ladewid. R4.3:ein;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+5K2:6;R4.3:aus;Ladewid. R4.3:aus;;Prüfen;6;;Abzweig und Widerstandsanschluss vor Ort prüfen;
+X1:PE38;T1:PE;Trafo PE;;Prüfen;6;;Klemmenplan PE38 zusätzlich für Spindel und Späneförderer;
+G0:X131;4A1:PE;NC PE G0;;Prüfen;6;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+X2:4;G0:72;BTB +;;Prüfen;6;;Bl. 3.0/8.0 handschriftlich, Klemmenliste X2:4 ohne Gerätename 72;
+G0:44;Spindelregler:96;Spindel Ref.;;Prüfen;6;;Handschrift, Reglerbaugruppe prüfen;
+G0:7;R-1k:1;Temp. R R-1k:1;;Prüfen;6;;Widerstand ohne Kennzeichen;
+R-1k:2;G0:5;Temp. R G0:5;;Prüfen;6;;Widerstand ohne Kennzeichen;
+Pot.P24;BG:1;BG +24V;;Prüfen;6;BG-Zwischenkreis;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+BG:1-R;G20:1;BG Widerst. G20:1;;Prüfen;6;BG-Zwischenkreis;Pin 1 und Bauteilkennzeichen am Gerät prüfen;
+BG:P200A;G20:2;BG Widerst. G20:2;;Prüfen;6;BG-Zwischenkreis;Widerstand ohne Anschlussnummern;
+X141:12;N11:56;Sp SW+;;Prüfen;7;;Bei C-Achse Spindelregler N21 statt N11;
+X141:25;N11:14;Sp SW-;;Prüfen;7;;Bei C-Achse Spindelregler N21 statt N11;
+X141:9;N11:9;Sp FG Ref;;Prüfen;7;;Bei C-Achse Spindelregler N21 statt N11 / X141:9 im Plan bei Spindel und X, reale Abzweigung prüfen;
+X141:22;5K1:53;Sp FG 5K1 Ein;;Prüfen;7;;Bei C-Achse Spindelregler N21 statt N11;5K1
+5K1:54;X5:33;Sp FG X5:33 Ein;;Prüfen;7;;Handschrift bzw. Ausstattungsvariante, tatsächliche Klemmenfolge prüfen;X5:33
+X5:32;N11:65;Sp FG X5:32 Aus;;Prüfen;7;;Bei C-Achse Spindelregler N21 statt N11;X5:32
+X5:33;X5:32;Sp FG X5:32 X5:33 Ein;;Prüfen;7;ohne Index;"Bestandsbrücke laut Variantenhinweis; am Gerät prüfen";X5:32
+X141:9;N12:9;X FG Ref;;Prüfen;7;;X141:9 im Plan bei Spindel und X, reale Abzweigung prüfen;
+A90:L1;3M1:U;Sp U;;Prüfen;7;;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;
+A28:1L1;X1:24;X U Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:24
+X1:24;3M2:U;X U Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:24
+A28:2L1;X1:27;Z U Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:27
+X1:27;3M3:U;Z U Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:27
+A90:L2;3M1:V;Sp V;;Prüfen;7;;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;
+A28:1L2;X1:25;X V Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:25
+X1:25;3M2:V;X V Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:25
+A28:2L2;X1:28;Z V Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:28
+X1:28;3M3:V;Z V Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:28
+A90:L3;3M1:W;Sp W;;Prüfen;7;;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;
+A28:1L3;X1:26;X W Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:26
+X1:26;3M2:W;X W Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:26
+A28:2L3;X1:29;Z W Ein;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:29
+X1:29;3M3:W;Z W Aus;;Prüfen;7, 33;;"Klemmen im Stromlaufplan gestrichen; Klemmenliste führt sie";X1:29
+X1:PE38;3M1:PE;Sp PE;;Prüfen;7, 33;;Klemmenangabe aus PDF 33, Bl. 3.1 handschriftlich bearbeitet;
+X1:PE27;3M2:PE;X PE;;Prüfen;7, 33;;Klemmenangabe aus PDF 33, Bl. 3.1 handschriftlich bearbeitet;
+X1:PE31;3M3:PE;Z PE;;Prüfen;7, 33;;Klemmenangabe aus PDF 33, Bl. 3.1 handschriftlich bearbeitet;
+N1:X311;XS311;TG Kabel XS311;;Prüfen;7;;"11-adrige Geberleitung, Einzelpins fehlen; bei C-Achse Spindelvariante beachten";
+N1:X321;XS321;TG Kabel XS321;;Prüfen;7;;"11-adrige Geberleitung, Einzelpins fehlen; bei C-Achse Spindelvariante beachten";
+N1:X331;XS331;TG Kabel XS331;;Prüfen;7;;"11-adrige Geberleitung, Einzelpins fehlen; bei C-Achse Spindelvariante beachten";
+A01:AO3/4;N21:56;WZ SW+;;Prüfen;8;12;Bei C-Achse N23 statt N21. Analoganschlüsse siehe PDF 10;
+A01:AO5/6;N21:14;WZ SW-;;Prüfen;8;12;Bei C-Achse N23 statt N21. Analoganschlüsse siehe PDF 10;
+N21:9;20K1:13;WZ FG 20K1 20K1:13 Ein;;Prüfen;8;12;Bei C-Achse N23 statt N21;20K1
+20K1:14;N21:65;WZ FG Aus;;Prüfen;8;12;Bei C-Achse N23 statt N21;20K1
+WZ:X341;XS341;WZ TG;;Prüfen;8;12;11-adrige Geberleitung, Einzelpins fehlen;
+WZ:3L1;3X1:C1;WZ U Ein;;Prüfen;8;12;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;3X1:C1
+WZ:3L2;3X1:C3;WZ V Ein;;Prüfen;8;12;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;3X1:C3
+WZ:3L3;3X1:C5;WZ W Ein;;Prüfen;8;12;Leistungsteil nach Plan, Anschlusskennzeichnung am Gerät prüfen;3X1:C5
+N1:X331;XS311;C TG XS311;;Prüfen;8;C-Achse;Variante PDF 7, 11-adrige Leitung ohne Einzelpins;
+TG-N2;C:X341;C TG;;Prüfen;8;C-Achse;Abzweig aus PDF 7, Einzelpins fehlen;
+Pot.1L1;4Q1:1;Netzteil L1 Ein;;Prüfen;9;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;4Q1
+Pot.1L2;4Q1:3;Netzteil L2 Ein;;Prüfen;9;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;4Q1
+Pot.1L3;4Q1:5;Netzteil L3 Ein;;Prüfen;9;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;4Q1
+X2:1;4F2:2;Last + Ein;;Prüfen;9;;Gemeinsamer Abzweig, Klemmenfolge prüfen;4F2
+4X1:1;4X1:4;Erdtrennkl. Ein;;Prüfen;9;;Brücke am Gerät prüfen;4X1:4
+X1:PE37;4A1:PE;NC PE X1;;Prüfen;9, 33;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+4A1:PE;4A3:PE;EA PE;;Prüfen;9;;Mehrfach bezeichnete PE-/N-Klemmen, tatsächliche Klemmstelle abgleichen;
+A01:PE;Pot.PE;SPS PE;;Prüfen;10;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+A01:L+;A01:E0/1;SPS +24V A01:E0/1;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:N;A01:E0/2;SPS 0V A01:E0/2;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:L+;A01:E1/1;SPS +24V A01:E1/1;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:N;A01:E1/2;SPS 0V A01:E1/2;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:L+;A01:E2/1;SPS +24V A01:E2/1;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:N;A01:E2/2;SPS 0V A01:E2/2;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:L+;A01:AO/1;SPS +24V A01:AO/1;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:N;A01:AO/2;SPS 0V A01:AO/2;;Prüfen;10;;Gemeinsames Potential, physische Verteilung prüfen;
+A01:AO4;A01:AO3;AO Br. A01:AO3;;Prüfen;10;;Verdrahtung am Analogmodul prüfen;
+A01:AO8;A01:AO7;AO Br. A01:AO7;;Prüfen;10;;Verdrahtung am Analogmodul prüfen;
+A01:CH0/4;R-CH0:1;AO Last R-CH0:1;;Prüfen;10;;Unnummerierter Widerstand, Anschluss vor Ort prüfen;
+R-CH0:2;A01:CH0/10;AO Last A01:CH0/10;;Prüfen;10;;Unnummerierter Widerstand, Anschluss vor Ort prüfen;
+A01:CH1/8;R-CH1:1;AO Last R-CH1:1;;Prüfen;10;;Unnummerierter Widerstand, Anschluss vor Ort prüfen;
+R-CH1:2;A01:CH1/10;AO Last A01:CH1/10;;Prüfen;10;;Unnummerierter Widerstand, Anschluss vor Ort prüfen;
+X2:3;5A0.0:A1;Not-Aus + X2:3;;Prüfen;11;;Plan handschriftlich X2:3, Klemmenliste X2:4;
+X2:18;15K3:13;Freifahren 15K3 15K3:13 Ein;;Prüfen;11;;Abzweig an der Maschine prüfen;15K3
+X2:19;18K1:43;Not-Aus Rev. Ein;;Prüfen;11, 34;7;Option 7 bzw. Bestandsbrücke prüfen;18K1
+18K1:44;X2:20;Not-Aus Rev. Aus;;Prüfen;11, 34;7;Option 7 bzw. Bestandsbrücke prüfen;18K1
+18X1:D1;5S1.1:11;Not-Aus Bett 18X1:D1 5S1.1:11 Aus;;Prüfen;11;;Abzweig und Steckervariante prüfen;18X1:D1
+18X1:D1;5S1.1:21;Not-Aus Bett 18X1:D1 5S1.1:21 Aus;;Prüfen;11;;Abzweig und Steckervariante prüfen;18X1:D1
+Pot.P24;5A0.0:13;PNOZ + Pot.P24;;Prüfen;11;;Handschrift nennt A1, Verdrahtung prüfen;
+5K1:A1;5K1.1:A1;Ladezeit;;Prüfen;11;;Parallele Spulen, reale Abzweigung prüfen;
+5K1:A1;5V1:K;Spulendiode 5V1:K;;Prüfen;11;;Parallelpfad, reale Ausführung prüfen;
+5K1:A2;5V1:A;Spulendiode 5V1:A;;Prüfen;11;;Parallelpfad, reale Ausführung prüfen;
+5K2:A1;5V2:K;Spulendiode 5V2:K;;Prüfen;11;;Parallelpfad, reale Ausführung prüfen;
+5K2:A2;5V2:A;Spulendiode 5V2:A;;Prüfen;11;;Parallelpfad, reale Ausführung prüfen;
+X2:17;X2:18;Stg. Br.;;Prüfen;11;ohne Option 5;Nur Bestandsvariante ohne Stangenvorschub, tatsächliche Ausführung prüfen;
+X2:19;X2:20;Rev. Br.;;Prüfen;11;ohne Option 7;Nur Bestandsvariante ohne Revolver, tatsächliche Ausführung prüfen;
+18X1:D1;18X1:D2;Blindst. 18X1:D2;;Prüfen;11;Blindstecker;Blindstecker je nach Revolverausführung, Belegung vor Ort prüfen;
+X0:2;X0:5;F P KSS + X0:2;;Prüfen;12;;"Plan zeigt gemeinsamen Potentialstrich; Klemmenliste nennt X2:4";
+X0:6;6K1:A;F P KSS-T. X0:6 Aus;;Prüfen;12, 32;;Spulenanschluss im Plan als A bezeichnet, Aufdruck am Schütz prüfen;X0:6
+X131:1;X0:3;F P NC-Ein-T. X0:3 Ein;;Prüfen;12;;NC-Anschluss X131 am 810T-Bediengerät identifizieren;X0:3
+X0:4;X131:2;F P NC-Ein-T. X0:4 Aus;;Prüfen;12;;NC-Anschluss X131 am 810T-Bediengerät identifizieren;X0:4
+X0:8;6K2:A;F P Licht-T. X0:8 Aus;;Prüfen;12, 32;;Spulenanschluss im Plan als A bezeichnet, Aufdruck am Schütz prüfen;X0:8
+X0:12;6K3:A;F P Späne-T. X0:12 Aus;;Prüfen;12, 32;11;Spulenanschluss im Plan als A bezeichnet, Aufdruck am Schütz prüfen;X0:12
+6K3:A2;X2:13;Späne 0V X2:13;;Prüfen;12;11;Klemmenliste nennt X2:14;
+X5:6;X5:10;Ventil 0V;;Prüfen;12;;Handschrift bzw. Ausstattungsvariante, tatsächliche Klemmenfolge prüfen;
+X2:7;X5:1;Ventile +;;Prüfen;12, 13;;Handschriftlicher Nachtrag;
+X2:8;15K5:11;Index + X2:8;;Prüfen;12;1;Klemmenliste X2:5;
+X5:34;6Y1:+;Index Aus;;Prüfen;12;1;Ventilpin funktional bezeichnet;X5:34
+6Y1:-;X5:46;Index 0V 6Y1;;Prüfen;12;1;Ventilpin funktional bezeichnet;
+X5:46;Pot.N24X5;Index 0V Pot.N24X5;;Prüfen;12;1;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X2:8;15K1:13;KSS I +;;Prüfen;12;;Abzweig am gemeinsamen Potential prüfen;
+X5:35;6Y2:+;KSS I Aus;;Prüfen;12;;Ventilpin funktional bezeichnet;X5:35
+6Y2:-;X5:47;KSS I 0V 6Y2;;Prüfen;12;;Ventilpin funktional bezeichnet;
+X5:47;Pot.N24X5;KSS I 0V Pot.N24X5;;Prüfen;12;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X2:8;15K2:13;Spülen +;;Prüfen;12;2;Abzweig am gemeinsamen Potential prüfen;
+X5:36;6Y3:+;Spülen Aus;;Prüfen;12;2;Ventilpin funktional bezeichnet;X5:36
+6Y3:-;X5:48;Spülen 0V 6Y3;;Prüfen;12;2;Ventilpin funktional bezeichnet;
+X5:48;Pot.N24X5;Spülen 0V Pot.N24X5;;Prüfen;12;2;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:10;Pot.N24X5;Ventil 0V Pot.N24X5;;Prüfen;12;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+5A0.0:23;5A0.0:A1;Not-Aus RM Aus;;Prüfen;13;;Handschrift. Klemmenliste nennt 5K1.1:15 als Gegenanschluss;5A0.0:23
+X0:2;7S1.0:3;F P NC Start Ein;;Prüfen;13, 32;;X2:4 auf diesem Blatt gestrichen;7S1.0
+7S1.0:3;7S2.0:3;F P Spannen Ein;;Prüfen;13;;Abzweig im Panel prüfen;7S2.0
+7S2.0:4;XL0.0:B2.6;F P Spannen 7S2.0 Aus;;Prüfen;13;;Zwischenstecker ohne eindeutige Pinnummer;7S2.0
+X5:11;X2:25;NC Start X2:25 Ein;;Prüfen;13;;Gemeinsamer Abzweig mit Panel, physische Führung prüfen;X2:25
+X5:12;X2:26;Spannen X2:26 Ein;;Prüfen;13;;Gem. Abzweig mit Panel und Fußtaster, Führung prüfen;X2:26
+X2:6;X3.0:+;Eing. +24V X2:6;;Prüfen;13;;Handschrift X2:6, Klemmenliste X2:8;
+X2:14;X3.0:-;Eing. 0V X2:14;;Prüfen;13;;Handschrift X2:14, Klemmenliste X2:12;
+X5:1;X5:2;Bett +24V;;Prüfen;13;;Gezeichnete Potentialverteilung, reale Brücke bzw. Litze prüfen;
+Pot.P24P;8S1:3;F P Quitt. Ein;;Prüfen;14;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;8S1
+Pot.P24P;8S2:3;F P Edit Ein;;Prüfen;14;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;8S2
+X2:3;1Q2:13;Sich. RM 1Q2 X2:3 Ein;;Prüfen;14;;Handschrift X2:3, Klemmenliste X2:4;1Q2
+2Q1:14;2Q1.1:13;Sich. RM 2Q1.1 Ein;;Prüfen;14;;Kontakte optionsabhängig;2Q1.1
+2Q1.1:14;18Q1:13;Sich. RM 18Q1 Ein;;Prüfen;14;;Kontakte optionsabhängig;18Q1
+18Q1:14;1F1:23;Sich. RM 1F1 Ein;;Prüfen;14;;Kontakte optionsabhängig;1F1
+2F4:24;18F1:23;Sich. RM 18F1 Ein;;Prüfen;14;;Kontakte optionsabhängig;18F1
+18F1:24;X3.0:B0.6;Sich. RM Aus;;Prüfen;14;;Kontakte optionsabhängig;18F1
+X2:6;X3.0:B1.0;24V RM;;Prüfen;15;;Handschrift mit Vermerk X3.0:+, Klemmenliste X2:5;
+Pot.P24P;8S4:3;F P Türüberbr. Ein;;Prüfen;15;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;8S4
+X5:2;8S5:3;Türkontakt +;;Prüfen;15;;Randvermerk ab 1.93, Ausführung prüfen;
+8S5:4;X5:16;Türkontakt Ein;;Prüfen;15;;Randvermerk ab 1.93, Ausführung prüfen;X5:16
+X5:16;X3.0:B1.3;Türkontakt Aus;;Prüfen;15;;Randvermerk ab 1.93, Ausführung prüfen;X5:16
+X5:22;X3.0:B2.3;Ende +Z X5:22 X3.0 Aus;;Prüfen;17;;Zwischenkontakt für Reitstock prüfen;X5:22
+X5:19;10K1:A1;Ende +X X5:19 10K1 Aus;;Prüfen;17;;Abzweig zum Relais, physische Führung prüfen;X5:19
+10K1:A2;X2:13;Endlage 0V 10K1;;Prüfen;17;;"Handschrift X2:13; bei 10K4 nennt Klemmenliste X2:15";
+X5:20;10K2:A1;Ende -X X5:20 10K2 Aus;;Prüfen;17;;Abzweig zum Relais, physische Führung prüfen;X5:20
+10K2:A2;X2:13;Endlage 0V 10K2;;Prüfen;17;;"Handschrift X2:13; bei 10K4 nennt Klemmenliste X2:15";
+X5:22;10K3:A1;Ende +Z X5:22 10K3 Aus;;Prüfen;17;;Abzweig zum Relais, physische Führung prüfen;X5:22
+10K3:A2;X2:13;Endlage 0V 10K3;;Prüfen;17;;"Handschrift X2:13; bei 10K4 nennt Klemmenliste X2:15";
+X5:23;10K4:A1;Ende -Z X5:23 10K4 Aus;;Prüfen;17;;Abzweig zum Relais, physische Führung prüfen;X5:23
+10K4:A2;X2:13;Endlage 0V;;Prüfen;17;;"Handschrift X2:13; bei 10K4 nennt Klemmenliste X2:15";
+18K1:54;X3.0:B3.1;Rev. Not-Aus;;Prüfen;18;7;Varianten mit Blindstecker bzw. Brücke;
+18A1:A01/07;X3.0:B3.2;Rev. bereit;;Prüfen;18;7;Varianten mit Blindstecker bzw. Brücke;
+Pot.P24P;11S1:3;F P Rev. Hand Ein;;Prüfen;18;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;11S1
+11S1:4;XS0.0:25;F P Rev. Hand 11S1 Aus;;Prüfen;18;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;11S1
+XL0.0:B3.0;X3.0:B3.3;F P Rev. Hand Aus;;Prüfen;18;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;Panelumsetzer
+Pot.P24P;X3.0:B3.1;F P Rev. Ersatz X3.0:B3.1;;Prüfen;18;ohne Revolver;Planvermerk für Variante ohne Revolver, Lage der Brücken vor Ort prüfen;
+Pot.P24P;X3.0:B3.2;F P Rev. Ersatz X3.0:B3.2;;Prüfen;18;ohne Revolver;Planvermerk für Variante ohne Revolver, Lage der Brücken vor Ort prüfen;
+X2:6;X3.1:+;EA 24V X3.1;;Prüfen;20;;Handschrift X2:6, Klemmenliste X2:7;
+X2:14;X3.1:-;EA 0V;;Prüfen;20;;Handschrift X2:14, Klemmenliste X2:15;
+X2:6;X4.0:+;EA 24V X4.0;;Prüfen;21;;Handschrift X2:6, Klemmenliste X2:8;
+X2:14;X4.0:-;EA 0V X4.0;;Prüfen;21;;Handschrift X2:14, Klemmenliste X2:13;
+13H2:X2;Pot.N24P;F P Zykl.Start 0V;;Prüfen;21;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+13H5:X2;Pot.N24P;F P Gespannt 0V;;Prüfen;21;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+13K3:A2;Pot.N24;Zählimp. 0V;;Prüfen;21;13;Abgriff N24 ohne eindeutige Klemme;
+X4.0:B0.5;13K0:A1;El.III X4.0;;Prüfen;21;8;Elektro III im Hauptstromkreis PDF 4 durchgestrichen;
+13K0:A2;Pot.N24;El.III 0V;;Prüfen;21;8;Abgriff N24 ohne eindeutige Klemme;
+X4.0:B0.3;13K4:?;Reserve;;Prüfen;21;;Nur handschriftlicher Gerätehinweis, kein vollständiger Strompfad;
+X5:37;14Y1:+;Spann vor Aus;;Prüfen;22;;Ventilpin funktional bezeichnet;X5:37
+14Y1:-;X5:49;Spann vor 0V 14Y1;;Prüfen;22;;Ventilpin funktional bezeichnet;
+X5:49;Pot.N24X5;Spann vor 0V Pot.N24X5;;Prüfen;22;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:38;14Y2:+;Spann zurück Aus;;Prüfen;22;;Ventilpin funktional bezeichnet;X5:38
+14Y2:-;X5:50;Spann zurück 0V 14Y2;;Prüfen;22;;Ventilpin funktional bezeichnet;
+X5:50;Pot.N24X5;Spann zurück 0V Pot.N24X5;;Prüfen;22;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:39;14Y3:+;Luft 1 Aus;;Prüfen;22;9;Ventilpin funktional bezeichnet;X5:39
+14Y3:-;X5:51;Luft 1 0V 14Y3;;Prüfen;22;9;Ventilpin funktional bezeichnet;
+X5:51;Pot.N24X5;Luft 1 0V Pot.N24X5;;Prüfen;22;9;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:40;14Y4:+;Luft 2 Aus;;Prüfen;22;9;Ventilpin funktional bezeichnet;X5:40
+14Y4:-;X5:52;Luft 2 0V 14Y4;;Prüfen;22;9;Ventilpin funktional bezeichnet;
+X5:52;Pot.N24X5;Luft 2 0V Pot.N24X5;;Prüfen;22;9;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:41;14Y5:+;Luft 3 Aus;;Prüfen;22;9;Ventilpin funktional bezeichnet;X5:41
+14Y5:-;X5:53;Luft 3 0V 14Y5;;Prüfen;22;9;Ventilpin funktional bezeichnet;
+X5:53;Pot.N24X5;Luft 3 0V Pot.N24X5;;Prüfen;22;9;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:42;14Y6:+;Luft 4 Aus;;Prüfen;22;9;Ventilpin funktional bezeichnet;X5:42
+14Y6:-;X5:54;Luft 4 0V 14Y6;;Prüfen;22;9;Ventilpin funktional bezeichnet;
+X5:54;Pot.N24X5;Luft 4 0V Pot.N24X5;;Prüfen;22;9;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:43;14Y7:+;Schmieren Aus;;Prüfen;22;;Ventilpin funktional bezeichnet;X5:43
+14Y7:-;X5:55;Schmieren 0V 14Y7;;Prüfen;22;;Ventilpin funktional bezeichnet;
+X5:55;Pot.N24X5;Schmieren 0V Pot.N24X5;;Prüfen;22;;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:44;15Y1:+;Reitst. vor Aus;;Prüfen;23;6;Ventilpin funktional bezeichnet;X5:44
+15Y1:-;X5:56;Reitst. vor 0V 15Y1;;Prüfen;23;6;Ventilpin funktional bezeichnet;
+X5:56;Pot.N24X5;Reitst. vor 0V Pot.N24X5;;Prüfen;23;6;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X5:45;15Y2:+;Reitst. rück Aus;;Prüfen;23;6;Ventilpin funktional bezeichnet;X5:45
+15Y2:-;X5:57;Reitst. rück 0V 15Y2;;Prüfen;23;6;Ventilpin funktional bezeichnet;
+X5:57;Pot.N24X5;Reitst. rück 0V Pot.N24X5;;Prüfen;23;6;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X4.0:B2.4;15K4:A1;Stange Ein X4.0;;Prüfen;23;5;"Abzweig zu X2:29; Klemmenliste nennt XL0.0:B0.6 und 15K4:A1 an X2:29";
+X4.0:B2.4;X2:29;F P Stange RM;;Prüfen;23;5;Abzweig zur Relaisspule, reale Führung prüfen;
+15H1:X2;Pot.N24P;F P Stange Ein 0V;;Prüfen;23;5;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+16K1:A2;Pot.N24;Automatik 0V;;Prüfen;24;Automatik;Abgriff N24 ohne eindeutige Klemme;
+16H1:X2;Pot.N24P;F P Störung 0V;;Prüfen;24;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+5K2:54;XL0.0:B0.4;F P Antr.-LED Ein;;Prüfen;24;;Handschrift 14 statt 54 prüfen;Panelumsetzer
+16H2:X2;Pot.N24P;F P Antr. Ein 0V;;Prüfen;24;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+X2:5;5K2:53;Antr. Ein + X2:5;;Prüfen;24;;"Handschrift 13 statt 53; Klemmenliste X2:6";
+16H3:X2;Pot.N24P;F P Antr. Stör. 0V;;Prüfen;24;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+X4.0:B3.0;18A1:E30/01;Rev Pos 1;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.1;18A1:E30/02;Rev Pos 2;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.2;18A1:E30/03;Rev Pos 4;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.3;18A1:E30/04;Rev Pos 8;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.4;18A1:E30/05;Rev rechts;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.5;18A1:E30/06;Rev links;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";
+X4.0:B3.6;18A1:E30/07;Rev Hand Aus;;Prüfen;25;7;"Zielbezeichnung nach Detailblatt 18.1 (PDF 28); Übersicht PDF 26 weicht ab";X4.0:B3.6
+X2:31;18S1:1;Rev Quitt. + 18S1:1;;Prüfen;25;7;Gemeinsames Potential P24X2, Verteilung prüfen;
+18S1:2;X4.0:B3.4;Rev Quitt. X4.0:B3.4;;Prüfen;25;7;Abzweig auf Steuerleitung prüfen;
+X2:31;18S1:3;Rev Quitt. + 18S1:3;;Prüfen;25;7;Gemeinsames Potential P24X2, Verteilung prüfen;
+18S1:4;X4.0:B3.5;Rev Quitt. X4.0:B3.5;;Prüfen;25;7;Abzweig auf Steuerleitung prüfen;
+X2:31;18S2:1;Rev Hand +;;Prüfen;25;7;Gemeinsames Potential P24X2, Verteilung prüfen;
+18S2:2;X4.0:B3.6;Rev Hand Ein;;Prüfen;25;7;Abzweig auf Steuerleitung prüfen;X4.0:B3.6
+17H1:X2;Pot.N24P;F P Tür offen 0V;;Prüfen;25;;Gemeinsamer Rückleiter, physische Verteilung prüfen;
+18X1:D3;18X1:D5;Blindst. 18X1:D3;;Prüfen;26;7;Übersicht 18.2 und Nachträge im Detailplan vergleichen, Pin am Stecker prüfen;
+18X1:D5;18X1:B3;Blindst. 18X1:B3;;Prüfen;26;7;Übersicht 18.2 und Nachträge im Detailplan vergleichen, Pin am Stecker prüfen;
+Pot.1L1;18Q1:1;Rev U 18Q1 Ein;;Prüfen;27;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;18Q1
+18Q1:2;18K1:1;Rev U 18K1 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K1
+18K1:2;18K2:1;Rev U 18K2 Ein;;Prüfen;27;7;"Detailblatt; Übersicht PDF 26 verwendet andere Kontaktnummern";18K2
+18K1:2;18K3:5;Rev U 18K1 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K1
+18K2:2;18X1:C1;Rev U 18X1:C1 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C1
+18X1:C1;X181:1;Rev U 18X1:C1 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C1
+X181:1;M1:U1;Rev U X181:1 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;X181:1
+18K2:2;18K3:2;Rev U 18K2 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K2
+18K3:2;18RC1:U;Rev RC 18RC1:U;;Prüfen;27;7;RC-Anschluss und Abzweigpunkt prüfen;
+Pot.1L2;18Q1:3;Rev V 18Q1 Ein;;Prüfen;27;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;18Q1
+18Q1:4;18K1:3;Rev V 18K1 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K1
+18K1:4;18K2:3;Rev V 18K2 Ein;;Prüfen;27;7;"Detailblatt; Übersicht PDF 26 verwendet andere Kontaktnummern";18K2
+18K1:4;18K3:3;Rev V 18K1 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K1
+18K2:4;18X1:C3;Rev V 18X1:C3 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C3
+18X1:C3;X181:2;Rev V 18X1:C3 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C3
+X181:2;M1:V1;Rev V X181:2 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;X181:2
+18K2:4;18K3:4;Rev V 18K2 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K2
+18K3:4;18RC1:V;Rev RC 18RC1:V;;Prüfen;27;7;RC-Anschluss und Abzweigpunkt prüfen;
+Pot.1L3;18Q1:5;Rev W 18Q1 Ein;;Prüfen;27;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;18Q1
+18Q1:6;18K1:5;Rev W 18K1 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K1
+18K1:6;18K2:5;Rev W 18K2 Ein;;Prüfen;27;7;"Detailblatt; Übersicht PDF 26 verwendet andere Kontaktnummern";18K2
+18K1:6;18K3:1;Rev W 18K1 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K1
+18K2:6;18X1:C5;Rev W 18X1:C5 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C5
+18X1:C5;X181:3;Rev W 18X1:C5 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:C5
+X181:3;M1:W1;Rev W X181:3 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;X181:3
+18K2:6;18K3:6;Rev W 18K2 Aus;;Prüfen;27;7;Abzweig der Wendeschaltung prüfen;18K2
+18K3:6;18RC1:W;Rev RC 18RC1:W;;Prüfen;27;7;RC-Anschluss und Abzweigpunkt prüfen;
+Pot.PE;18X1:PE;Rev PE Pot.PE;;Prüfen;27;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+18X1:PE;X181:PE;Rev PE;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+X181:PE;M1:PE;Rev PE M1;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+M1:b;X181:4;Rev Temp X181:4 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;X181:4
+X181:4;18X1:B4;Rev Temp 18X1:B4 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:B4
+18X1:B4;18A2:1;Rev Temp 18X1:B4 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:B4
+M1:a;X181:5;Rev Temp X181:5 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;X181:5
+X181:5;18X1:B5;Rev Temp 18X1:B5 Ein;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:B5
+18X1:B5;18A2:2;Rev Temp 18X1:B5 Aus;;Prüfen;27;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18X1:B5
+X2:3;18F1:2;Rev +24V 18F1 Ein;;Prüfen;28;7;Handschrift X2:3;18F1
+18F1:1;18X1:D3;Rev +24V 18F1 Aus;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18F1
+18X1:D4;X2:31;Rev +24V 18X1:D4 Aus;;Prüfen;28;7;Klemmenliste nennt X2:32;18X1:D4
+X2:31;18A2:L1+;Rev Schutz +;;Prüfen;28, 34;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18A2:N;X2:13;Rev Schutz 0V;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18A1:0;X2:13;Rev 0V 18A1;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+X2:31;18A1:+;Rev +24V X2:31 Aus;;Prüfen;28;7;Abzweig auf Zeichnung, Führung prüfen;X2:31
+18A2:B1;18A2:B2;Rev Therm.;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+X2:32;18K4:13;Rev Index +;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18K4:14;18X1:B7;Rev Index 18X1:B7 Ein;;Prüfen;28;7;Übersicht PDF 26 und Detail abgleichen;18X1:B7
+18X1:B7;X181:7;Rev Index 18X1:B7 Aus;;Prüfen;28;7;Übersicht PDF 26 und Detail abgleichen;18X1:B7
+X181:7;Y1:A1;Rev Index X181:7 Aus;;Prüfen;28;7;Übersicht PDF 26 und Detail abgleichen;X181:7
+Y1:A2;X181:6;Rev Index 0V Y1;;Prüfen;28;7;Gemeinsamer Rückleiter und Steckernummer prüfen;
+X181:6;18X1:B6;Rev Index 0V;;Prüfen;28;7;Gemeinsamer Rückleiter und Steckernummer prüfen;
+18X1:B6;X2:13;Rev Index 0V X2;;Prüfen;28;7;Gemeinsamer Rückleiter und Steckernummer prüfen;
+18A1:A01/02;18A2:11;Rev RM;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18A2:14;18K1:A1;Rev Not-Aus 18A2;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18A1:A01/03;18K5:11;Rev rechts 18K5 Ein;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K5
+18K5:12;18K3:21;Rev rechts 18K3 Ein;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K3
+18K3:22;18K2:A1;Rev rechts Aus;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K3
+18A1:A01/04;18K5:21;Rev links 18K5 Ein;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K5
+18K5:22;18K2:21;Rev links 18K2 Ein;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K2
+18K2:22;18K3:A1;Rev links Aus;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K2
+18A1:A01/05;18K4:A1;Rev Index 18K4 Ein;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;18K4
+18A1:A01/06;18K5:A1;Rev Stop;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+5A0.0:34;18A1:E30/00;Rev Not-Aus 5A0.0;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+5A0.0:A1;5A0.0:33;Rev Not-Aus +;;Prüfen;28;7;Handschriftlicher Nachtrag;
+18A1:+;18K1:53;Rev Not-Aus 18K1:53;;Prüfen;28;7;Abzweig am gemeinsamen Potential prüfen;
+18X1:D6;X3.0:B3.1;Rev Not-Aus X3.0;;Prüfen;28;7;Handschrift an 18X1, Variante prüfen;
+18X1:D8;X3.0:B3.2;Rev bereit;;Prüfen;28;7;Handschrift an 18X1, Variante prüfen;
+18K1:A2;X2:12;Rev 0V 18K1;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18K2:A2;X2:12;Rev 0V 18K2;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18K3:A2;X2:12;Rev 0V 18K3;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18K4:A2;X2:13;Rev 0V 18K4;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+18K5:A2;X2:13;Rev 0V 18K5;;Prüfen;28;7;Revolverausführung und Gerätebezeichnungen mit Detailblatt abgleichen;
+Y1:A1;18V1:K;Index Diode 18V1:K;;Prüfen;28;7;Parallele Ventildiode, physische Ausführung prüfen;
+Y1:A2;18V1:A;Index Diode 18V1:A;;Prüfen;28;7;Parallele Ventildiode, physische Ausführung prüfen;
+18K1:A1;18K1-U:1;Spulenschutz 18K1-U:1;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18K1:A2;18K1-U:2;Spulenschutz 18K1-U:2;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18K2:A1;18K2-U:1;Spulenschutz 18K2-U:1;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18K2:A2;18K2-U:2;Spulenschutz 18K2-U:2;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18K3:A1;18K3-U:1;Spulenschutz 18K3-U:1;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18K3:A2;18K3-U:2;Spulenschutz 18K3-U:2;;Prüfen;28;7;Überspannungsschutz am Schütz, Ausführung prüfen;
+18A1:A01/02;X181:B2;Rev Geber +;;Prüfen;29;7;Steckerbezeichnung X181/18X1 zwischen Detail und Übersicht prüfen;
+Pot.N24;X181:B1;Rev Geber 0V;;Prüfen;29;7;Potential im Plan, physische Gegenklemme vor Ort bestimmen;
+X181:B2;S1:bn;Geber + S1;;Prüfen;29;7;Abzweig und Steckervariante prüfen;
+X181:B1;S1:bl;Geber 0V S1;;Prüfen;29;7;Abzweig und Steckervariante prüfen;
+X181:B2;S7:bn;Geber + S7;;Prüfen;29;7;Abzweig und Steckervariante prüfen;
+X181:B1;S7:bl;Geber 0V S7;;Prüfen;29;7;Abzweig und Steckervariante prüfen;
+X181:B2;S8:bn;Geber + S8;;Prüfen;29;7;Abzweig und Steckervariante prüfen, S8 entfällt ab 07/1991;
+X181:B1;S8:bl;Geber 0V S8;;Prüfen;29;7;Abzweig und Steckervariante prüfen, S8 entfällt ab 07/1991;
+S1:ws;X181:A1;Rev Bit1 Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A1
+X181:A1;18A1:E04/00;Rev Bit1 Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A1
+S1:ge;X181:A2;Rev Bit2 Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A2
+X181:A2;18A1:E04/01;Rev Bit2 Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A2
+S1:gn;X181:A3;Rev Bit3 Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A3
+X181:A3;18A1:E04/02;Rev Bit3 Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A3
+S1:vio;X181:A4;Rev Bit4 Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A4
+X181:A4;18A1:E04/03;Rev Bit4 Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A4
+S1:sw;X181:A6;Rev Strobe Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A6
+X181:A6;18A1:E04/04;Rev Strobe Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A6
+S1:Parity;X181:A7;Rev Parity Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A7
+X181:A7;18A1:E04/05;Rev Parity Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A7
+S7:sw;X181:A8;Rev Index X181:A8 Ein;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A8
+X181:A8;18A1:E04/06;Rev Index X181:A8 Aus;;Prüfen;29;7;Einbaustecker X181/18X1 und Geberseite mit Übersicht PDF 26 abgleichen;X181:A8
+S8:sw;X181:A10;Rev Sperre Ein;;Prüfen;29;7;Entfällt laut Plan ab 07/1991;X181:A10
+X181:A10;18A1:E04/07;Rev Sperre Aus;;Prüfen;29;7;Entfällt laut Plan ab 07/1991;X181:A10
+X4.1:B0.4;AG100:E1/4;BCD 10;;Prüfen;30;12;"Zweiter Eingangsblock: Adressdruck auf Blatt 19.0 widersprüchlich; physischer Pin nach Zeichnung";
+X4.1:B0.5;AG100:E1/6;BCD 20;;Prüfen;30;12;"Zweiter Eingangsblock: Adressdruck auf Blatt 19.0 widersprüchlich; physischer Pin nach Zeichnung";
+X4.1:B0.6;AG100:E1/8;BCD 40;;Prüfen;30;12;"Zweiter Eingangsblock: Adressdruck auf Blatt 19.0 widersprüchlich; physischer Pin nach Zeichnung";
+X4.1:B0.7;AG100:E1/10;BCD 80;;Prüfen;30;12;"Zweiter Eingangsblock: Adressdruck auf Blatt 19.0 widersprüchlich; physischer Pin nach Zeichnung";
+X2:4;X0:5;F P KSS + X2;;Prüfen;32;;Klemmenplan, bei gemeinsamer Speisung Verlauf prüfen;
+X1:4;X5:62;WT L X1:4 X5:62 Aus;;Prüfen;33;;Klemmenliste, Stromlaufplan PDF 2 handschriftlich auf X5:60 geändert;X1:4
+X1:PE;X1:PE31;EXE PE X1:PE;;Prüfen;33;;PE-Verteilung, Einzelader oder Sammelschiene prüfen;
+X1:PE32;X1:PE27;PE Netzteil;;Prüfen;33;;PE-Verteilung, Einzelader oder Sammelschiene prüfen;
+X2:4;5A0.0:A1;Not-Aus + X2:4;;Prüfen;34;;Klemmenliste, Stromlaufplan PDF 11 handschriftlich X2:3;
+X2:3;X2:8;+24V Vert. X2:3;;Prüfen;34;;Verteilung nach Klemmenliste, Brücke oder Einzelader prüfen;
+X2:4;X2:8;+24V Vert. X2:8;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:4;X2:5;+24V Vert. X2:5;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:4;5A0.0:23;Not-Aus RM Ein;;Prüfen;34;;Klemmenliste gegen Handschrift PDF 13 prüfen;5A0.0:23
+X2:4;1Q2:13;Sich. RM 1Q2 X2:4 Ein;;Prüfen;34;;Klemmenliste, Handschrift PDF 14 nennt X2:3;1Q2
+X2:4;X2:12;+24V / 0V;;Prüfen;34;;Widerspruch: Klemmenliste nennt diese Verbindung, Stromlaufplan zeigt unterschiedliche Potentiale. Keine Druckfreigabe;
+X2:5;X3.0:B1.0;24V RM X2:5;;Prüfen;34;;Klemmenliste, Handschrift PDF 15 nennt X2:6;
+X2:5;15K5:11;Index + X2:5;;Prüfen;34;1;Klemmenliste, Stromlaufplan PDF 12 nennt X2:8;
+X2:5;X0:11;F P Ventile +;;Prüfen;34;;Klemmenliste, Versorgung an X0:11 örtlich prüfen;
+X2:5;5A0.0:13;PNOZ + X2;;Prüfen;34;;Klemmenliste, Handschrift PDF 11 prüfen;
+X2:6;X2:8;+24V Vert. X2:6;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:6;5K2:53;Antr. Ein + X2:6;;Prüfen;34;;Klemmenliste, Handschrift PDF 24 nennt X2:5 und Kontakt 13;
+X2:5;X2:7;+24V Vert. X2:7;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:7;X3.1:+;EA +24V X3.1;;Prüfen;34;;Klemmenliste, Handschrift PDF 20 nennt X2:6;
+X2:8;X3.0:+;Eing. +24V X2:8;;Prüfen;34;;Klemmenliste, Handschrift PDF 13 nennt X2:6;
+X2:8;X4.0:+;Ausg. +24V;;Prüfen;34;;Klemmenliste, Handschrift PDF 21 nennt X2:6;
+X2:15;X2:11;0V Vert. X2:11;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:12;X3.0:-;Eing. 0V X2:12;;Prüfen;34;;Klemmenliste, Handschrift PDF 13 nennt X2:14;
+X2:12;X2:?;0V Vert. X2:?;;Prüfen;34;;Zielziffer in der Klemmenliste unklar, Potential und Verlauf prüfen;
+X2:13;X4.0:-;Ausg. 0V;;Prüfen;34;;Klemmenliste, Handschrift PDF 21 nennt X2:14;
+X2:14;6K3:A2;Späne 0V X2:14;;Prüfen;34;11;Klemmenliste, Handschrift PDF 12 nennt X2:13;
+X2:10;X2:15;0V Vert. X2:10;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:15;10K4:A2;Endlage 0V X2:15;;Prüfen;34;;Klemmenliste, Handschrift PDF 17 nennt X2:13;
+X2:15;X3.1:-;EA 0V X2:15;;Prüfen;34;;Klemmenliste, Handschrift PDF 20 nennt X2:14;
+X2:16;X2:13;0V Vert. X2:13;;Prüfen;34;;Potentialverteilung, Ausführung als Einzelader oder Steckbrücke feststellen;
+X2:29;15K4:A1;Stange Ein X2;;Prüfen;34;5;"Klemmenliste; Abzweig in PDF 23 prüfen";
+X2:32;18X1:D4;Rev +24V 18X1:D4 Ein;;Prüfen;34;7;Klemmenliste, PDF 28 nennt X2:31;18X1:D4

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Spinner SB-CNC: PyVCP panel (AXIS, [DISPLAY] PYVCP), wired in postgui.hal.
+  Spindle speed bars: commanded and measured (encoder 05), 0..6000 rpm (motor rpm).
+  Bars: canvas_height < bar_height + 10 hides the min/max labels; the value is shown inside the bar.
+-->
+<pyvcp>
+<table>
+<tablesticky sticky="w"/>
+<tablerow/>
+<label><text>"Spdl cmd"</text></label>
+<bar>
+  <halpin>"spindle-cmd"</halpin>
+  <min_>0</min_>
+  <max_>6000</max_>
+  <canvas_width>192</canvas_width>
+  <canvas_height>18</canvas_height>
+  <bar_width>188</bar_width>
+  <bar_height>16</bar_height>
+  <format>"4.0f"</format>
+</bar>
+<tablerow/>
+<label><text>"Spdl act"</text></label>
+<bar>
+  <halpin>"spindle-speed"</halpin>
+  <min_>0</min_>
+  <max_>6000</max_>
+  <canvas_width>192</canvas_width>
+  <canvas_height>18</canvas_height>
+  <bar_width>188</bar_width>
+  <bar_height>16</bar_height>
+  <format>"4.0f"</format>
+</bar>
+</table>
+
+<!-- collet clamp (Schaublin W25): latching, state LED next to each button -->
+<table>
+<tablesticky sticky="w"/>
+<tablerow/>
+<led><halpin>"collet-clamped-led"</halpin><size>14</size><on_color>"green"</on_color><off_color>"grey"</off_color></led>
+<button><halpin>"collet-clamp"</halpin><text>"Clamp collet"</text><width>16</width></button>
+<tablerow/>
+<led><halpin>"collet-unclamped-led"</halpin><size>14</size><on_color>"yellow"</on_color><off_color>"grey"</off_color></led>
+<button><halpin>"collet-unclamp"</halpin><text>"Unclamp collet"</text><width>16</width></button>
+</table>
+
+<!-- tailstock: latching, state LED next to each button -->
+<table>
+<tablesticky sticky="w"/>
+<tablerow/>
+<led><halpin>"tailstock-fwd-led"</halpin><size>14</size><on_color>"green"</on_color><off_color>"grey"</off_color></led>
+<button><halpin>"tailstock-fwd"</halpin><text>"Tailstock forward"</text><width>16</width></button>
+<tablerow/>
+<led><halpin>"tailstock-ret-led"</halpin><size>14</size><on_color>"yellow"</on_color><off_color>"grey"</off_color></led>
+<button><halpin>"tailstock-ret"</halpin><text>"Tailstock retract"</text><width>16</width></button>
+</table>
+</pyvcp>

@@ -10,3 +10,4 @@ machine-stats.json*
 job-stats.csv
 *.log
 *.tmp
+pneumatics.state

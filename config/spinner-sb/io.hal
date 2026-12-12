@@ -1,7 +1,21 @@
 # Digital I/O on 7i77 (7i77.1.0). Pin numbers are provisional: match to actual wiring.
 
-loadrt and2 count=1
+loadrt and2 count=7
+loadrt or2  names=collet-set-or,tailstock-set-or
+loadrt not  names=collet-spindle-off
+loadrt flipflop names=collet-latch,tailstock-latch
 addf and2.0 servo-thread
+addf and2.1 servo-thread
+addf and2.2 servo-thread
+addf and2.3 servo-thread
+addf and2.4 servo-thread
+addf and2.5 servo-thread
+addf and2.6 servo-thread
+addf collet-set-or servo-thread
+addf tailstock-set-or servo-thread
+addf collet-spindle-off servo-thread
+addf collet-latch servo-thread
+addf tailstock-latch servo-thread
 
 # --- ESTOP: software user-enable AND hardware estop chain OK ---
 net estop-user    iocontrol.0.user-enable-out => and2.0.in0
@@ -21,3 +35,48 @@ net spindle-rev spindle.0.reverse => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-02
 
 # --- Coolant ---
 net coolant-flood hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-03
+
+# --- Pneumatics state memory ---
+# The valve state must survive a LinuxCNC restart / power cycle: pneu-state.py saves the latch states
+# to pneumatics.state on every change and, at startup, sets the latches to the saved state (restore
+# pulse, ORed into set below). Until it reports ready, the solenoid outputs are held off (AND with
+# ready), so a bistable valve is never switched to the default state while LinuxCNC comes up.
+loadusr -Wn pneu ./pneu-state.py
+net pneu-ready pneu.ready
+
+# --- Collet clamp (Schaublin W25 draw collet, pneumatic) ---
+# Latching: clamp button sets, unclamp button resets, state survives until the other is pressed.
+# Double-solenoid valve (documented machine: 14Y1 clamp M68 / 14Y2 unclamp M69, doc/sb_810t_schematics.md
+# sheet 14.0; verify on this lathe): the latch drives both solenoids, exactly one energised once ready.
+# Pneumatics are independent of machine enable and e-stop: the latches keep their state and the buttons
+# keep working with the machine off / in e-stop (this config only; hardware must keep the valve supply on).
+# Unclamp is blocked while the spindle is commanded on OR still turning (measured rpm, spindle-stopped
+# from postgui.hal; unlinked = blocked), so an e-stop coast-down cannot open the collet.
+net spindle-enable       => collet-spindle-off.in
+net collet-not-cmd       collet-spindle-off.out => and2.6.in0
+net spindle-stopped      => and2.6.in1
+net collet-unclamp-ok    and2.6.out => and2.1.in1
+net collet-unclamp-btn   => and2.1.in0
+net collet-unclamp-req   and2.1.out => collet-latch.reset
+net collet-clamp-btn     => collet-set-or.in0
+net collet-restore       pneu.collet-restore => collet-set-or.in1
+net collet-set           collet-set-or.out => collet-latch.set
+net collet-clamped       collet-latch.out => and2.2.in0 pneu.collet-fb
+net collet-unclamped     collet-latch.out-not => and2.3.in0
+net pneu-ready           => and2.2.in1 and2.3.in1
+net collet-clamp-drv     and2.2.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-04
+net collet-unclamp-drv   and2.3.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-05
+
+# --- Tailstock (pneumatic) ---
+# Latching like the collet: forward button sets, retract button resets (buttons: postgui.hal).
+# Double-solenoid valve (documented machine: 15Y1 forward M15 / 15Y2 back M16, sheet 15.0; verify): the latch
+# drives both solenoids, exactly one energised once ready.
+net tailstock-fwd-btn    => tailstock-set-or.in0
+net tailstock-restore    pneu.tailstock-restore => tailstock-set-or.in1
+net tailstock-set        tailstock-set-or.out => tailstock-latch.set
+net tailstock-ret-btn    => tailstock-latch.reset
+net tailstock-fwd        tailstock-latch.out => and2.4.in0 pneu.tailstock-fb
+net tailstock-ret        tailstock-latch.out-not => and2.5.in0
+net pneu-ready           => and2.4.in1 and2.5.in1
+net tailstock-fwd-drv    and2.4.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-06
+net tailstock-ret-drv    and2.5.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-07

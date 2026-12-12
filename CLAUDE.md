@@ -15,6 +15,8 @@ machine's kinematics.
   - `doc/kinematics.md` — authoritative source for scaling math (screw pitch, gearing, encoder counts).
     Mechanical changes go here first, then into the HAL/INI scale values.
   - `doc/retrofit-plan.md` — phased roadmap (bench → axes → spindle → I/O → tuning).
+  - `doc/sb_810t_schematics.md` — searchable transcription of the original schematic PDF (sheets, PLC I/O
+    map, terminal strips, drives). From a slightly different machine and this lathe has no turret: use as a hint, verify on the machine.
 - `config/spinner-sb/` — the machine config: `spinner-sb.ini`, `spinner-sb.hal` (axes, spindle, encoders),
   `io.hal` (digital I/O, estop), `shutdown.hal`, `tool.tbl`, and a `README.md` with the pin map.
 - `tools/` — helper scripts.

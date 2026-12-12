@@ -15,5 +15,9 @@ Launch: `linuxcnc spinner-sb.ini`
 | Drive enable | `output-00` |
 | Spindle fwd / rev | `output-01` / `output-02` |
 | Flood | `output-03` |
+| Collet clamp / unclamp solenoids | `output-04` / `output-05` |
+| Tailstock forward / retract solenoids | `output-06` / `output-07` |
 
 Everything marked TBD in the INI (scales, limits, tuning) is a placeholder; I/O pins are provisional.
+
+Pneumatics (collet, tailstock) keep their state across restarts: `pneu-state.py` writes `pneumatics.state` (git-ignored) on every change and restores it at startup; the solenoid outputs stay off until the restore is confirmed. No file = unclamped / retracted. Collet and tailstock ignore machine enable and e-stop (state and buttons stay); collet unclamp is blocked while the spindle is commanded on or turning (>= 20 rpm). The valve supply must not be cut by the hardware e-stop.

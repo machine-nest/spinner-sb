@@ -1,0 +1,34 @@
+# Postgui HAL: wires the PyVCP panel (panel.xml, component "pyvcp"). Runs after AXIS
+# has started, since the pyvcp.* pins don't exist before.
+
+# Spindle speed display. Measured: encoder 05 velocity (rev/s, see spinner-sb.hal) * 60, abs, so
+# reverse (M4) shows positive. Commanded: the abs rpm signal feeding the 7i77 analog out.
+loadrt scale names=spindle-rpm-scale
+loadrt abs   names=spindle-rpm-abs
+addf spindle-rpm-scale servo-thread
+addf spindle-rpm-abs   servo-thread
+setp spindle-rpm-scale.gain 60
+
+net spindle-vel-fb-rps  => spindle-rpm-scale.in
+net spindle-rpm-fb      spindle-rpm-scale.out => spindle-rpm-abs.in
+net spindle-rpm-fb-abs  spindle-rpm-abs.out   => pyvcp.spindle-speed
+net spindle-vel-cmd-rpm-abs => pyvcp.spindle-cmd
+
+# Spindle "stopped" (|rpm| < 20) for the collet unclamp interlock in io.hal; near.in2 stays 0.
+loadrt near names=spindle-stopped-chk
+addf spindle-stopped-chk servo-thread
+setp spindle-stopped-chk.difference 20
+net spindle-rpm-fb-abs => spindle-stopped-chk.in1
+net spindle-stopped    spindle-stopped-chk.out
+
+# Collet clamp buttons + state LEDs (latch in io.hal)
+net collet-clamp-btn   <= pyvcp.collet-clamp
+net collet-unclamp-btn <= pyvcp.collet-unclamp
+net collet-clamped     => pyvcp.collet-clamped-led
+net collet-unclamped   => pyvcp.collet-unclamped-led
+
+# Tailstock buttons + state LEDs (latch in io.hal)
+net tailstock-fwd-btn <= pyvcp.tailstock-fwd
+net tailstock-ret-btn <= pyvcp.tailstock-ret
+net tailstock-fwd     => pyvcp.tailstock-fwd-led
+net tailstock-ret     => pyvcp.tailstock-ret-led
