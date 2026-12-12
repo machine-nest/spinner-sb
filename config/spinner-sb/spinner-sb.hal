@@ -1,0 +1,140 @@
+# Core HAL: Mesa 7i80 + 7i77, analog servo drives X/Z, analog spindle.
+
+loadrt [KINS]KINEMATICS
+loadrt [EMCMOT]EMCMOT servo_period_nsec=[EMCMOT]SERVO_PERIOD num_joints=[KINS]JOINTS num_dio=16
+loadrt hostmot2
+loadrt [HOSTMOT2](DRIVER) config=[HOSTMOT2](CONFIG)
+setp hm2_[HOSTMOT2](BOARD).0.watchdog.timeout_ns 25000000
+loadrt pid names=pid.x,pid.z
+
+addf hm2_[HOSTMOT2](BOARD).0.read   servo-thread
+addf motion-command-handler         servo-thread
+addf motion-controller              servo-thread
+addf pid.x.do-pid-calcs             servo-thread
+addf pid.z.do-pid-calcs             servo-thread
+addf hm2_[HOSTMOT2](BOARD).0.write  servo-thread
+
+#*******************
+#  AXIS X  (joint 0, analogout0, encoder 03)
+#*******************
+
+setp pid.x.Pgain     [JOINT_0]P
+setp pid.x.Igain     [JOINT_0]I
+setp pid.x.Dgain     [JOINT_0]D
+setp pid.x.bias      [JOINT_0]BIAS
+setp pid.x.FF0       [JOINT_0]FF0
+setp pid.x.FF1       [JOINT_0]FF1
+setp pid.x.FF2       [JOINT_0]FF2
+setp pid.x.deadband  [JOINT_0]DEADBAND
+setp pid.x.maxoutput [JOINT_0]MAX_OUTPUT
+setp pid.x.error-previous-target true
+
+net x-index-enable <=> pid.x.index-enable
+net x-enable        => pid.x.enable
+net x-pos-cmd       => pid.x.command
+net x-pos-fb        => pid.x.feedback
+net x-output        => pid.x.output
+
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout0-scalemax [JOINT_0]OUTPUT_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout0-minlim   [JOINT_0]OUTPUT_MIN_LIMIT
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout0-maxlim   [JOINT_0]OUTPUT_MAX_LIMIT
+
+net x-output  => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout0
+net x-pos-cmd    joint.0.motor-pos-cmd
+net x-enable     joint.0.amp-enable-out
+# analogena enables all 7i77 analog outputs
+net x-enable  => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogena
+
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.03.scale [JOINT_0]ENCODER_SCALE
+
+net x-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.03.position
+net x-pos-fb => joint.0.motor-pos-fb
+net x-index-enable joint.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.03.index-enable
+
+net home-x => joint.0.home-sw-in
+net home-x => joint.0.neg-lim-sw-in
+net home-x => joint.0.pos-lim-sw-in
+
+#*******************
+#  AXIS Z  (joint 1, analogout1, encoder 04)
+#*******************
+
+setp pid.z.Pgain     [JOINT_1]P
+setp pid.z.Igain     [JOINT_1]I
+setp pid.z.Dgain     [JOINT_1]D
+setp pid.z.bias      [JOINT_1]BIAS
+setp pid.z.FF0       [JOINT_1]FF0
+setp pid.z.FF1       [JOINT_1]FF1
+setp pid.z.FF2       [JOINT_1]FF2
+setp pid.z.deadband  [JOINT_1]DEADBAND
+setp pid.z.maxoutput [JOINT_1]MAX_OUTPUT
+setp pid.z.error-previous-target true
+
+net z-index-enable <=> pid.z.index-enable
+net z-enable        => pid.z.enable
+net z-pos-cmd       => pid.z.command
+net z-pos-fb        => pid.z.feedback
+net z-output        => pid.z.output
+
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout1-scalemax [JOINT_1]OUTPUT_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout1-minlim   [JOINT_1]OUTPUT_MIN_LIMIT
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout1-maxlim   [JOINT_1]OUTPUT_MAX_LIMIT
+
+net z-output  => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout1
+net z-pos-cmd    joint.1.motor-pos-cmd
+net z-enable     joint.1.amp-enable-out
+
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.04.scale [JOINT_1]ENCODER_SCALE
+
+net z-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.04.position
+net z-pos-fb => joint.1.motor-pos-fb
+net z-index-enable joint.1.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.04.index-enable
+
+net home-z => joint.1.home-sw-in
+net home-z => joint.1.neg-lim-sw-in
+net home-z => joint.1.pos-lim-sw-in
+
+#*******************
+#  SPINDLE (analogout2 magnitude, encoder 05)
+#*******************
+
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-scalemax [SPINDLE_0]OUTPUT_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-minlim   [SPINDLE_0]OUTPUT_MIN_LIMIT
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-maxlim   [SPINDLE_0]OUTPUT_MAX_LIMIT
+
+net spindle-vel-cmd-rpm-abs spindle.0.speed-out-abs => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2
+net spindle-enable          spindle.0.on
+
+# encoder scale = counts/rev, so position = revs and velocity = rev/s
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.05.scale [SPINDLE_0]ENCODER_SCALE
+
+net spindle-revs         <= hm2_[HOSTMOT2](BOARD).0.encoder.05.position
+net spindle-revs         => spindle.0.revs
+net spindle-vel-fb-rps   <= hm2_[HOSTMOT2](BOARD).0.encoder.05.velocity
+net spindle-vel-fb-rps   => spindle.0.speed-in
+net spindle-index-enable spindle.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.05.index-enable
+net spindle-at-speed     => spindle.0.at-speed
+sets spindle-at-speed true
+
+#*******************
+#  Misc
+#*******************
+
+net machine-is-enabled <= motion.motion-enabled
+net coolant-flood      <= iocontrol.0.coolant-flood
+net probe-in           => motion.probe-input

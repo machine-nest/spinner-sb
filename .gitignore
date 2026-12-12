@@ -1,0 +1,12 @@
+.DS_Store
+*.expanded
+*.gen
+linuxcnc.var
+linuxcnc.var.bak
+tool.tbl.bak
+autosave.halscope
+__pycache__/
+machine-stats.json*
+job-stats.csv
+*.log
+*.tmp

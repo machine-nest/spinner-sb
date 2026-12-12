@@ -1,0 +1,19 @@
+# spinner-sb config
+
+Mesa 7i80DB (ethernet, 192.168.42.121) + 7i77 on sserial port 1. Analog +-10V servo drives for X/Z,
+0-10V spindle drive, quadrature encoder feedback, LinuxCNC position loop (`pid`).
+
+Launch: `linuxcnc spinner-sb.ini`
+
+| Function | 7i77 / FPGA |
+|-|-|
+| X drive | `7i77.1.1.analogout0`, `encoder.03` |
+| Z drive | `7i77.1.1.analogout1`, `encoder.04` |
+| Spindle speed | `7i77.1.1.analogout2`, `encoder.05` (index for threading) |
+| Estop chain OK | `7i77.1.0.input-00` |
+| Home X / Z | `input-01` / `input-02` (NC) |
+| Drive enable | `output-00` |
+| Spindle fwd / rev | `output-01` / `output-02` |
+| Flood | `output-03` |
+
+Everything marked TBD in the INI (scales, limits, tuning) is a placeholder; I/O pins are provisional.
