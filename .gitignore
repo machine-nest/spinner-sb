@@ -11,3 +11,4 @@ job-stats.csv
 *.log
 *.tmp
 pneumatics.state
+lube.state
