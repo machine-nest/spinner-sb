@@ -12,3 +12,4 @@ job-stats.csv
 *.tmp
 pneumatics.state
 lube.state
+position.txt

@@ -1,0 +1,17 @@
+; M57: grease impulse, [LUBE]PULSE seconds (same output as the automatic distance-based impulse).
+; Remapped in spinner-sb.ini: REMAP = M57 modalgroup=10 ngc=m57
+; Pulses motion.digital-out-02, ORed with lube.py's automatic pulse in io.hal.
+
+o<m57> sub
+
+  ; preview / verify: nothing to do
+  o10 if [#<_task> EQ 0]
+    o<m57> return [0]
+  o10 endif
+
+  M64 P2
+  G4 P[#<_ini[LUBE]PULSE>]
+  M65 P2
+
+o<m57> endsub [0]
+M2
