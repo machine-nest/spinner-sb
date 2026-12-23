@@ -57,8 +57,7 @@ net x-pos-fb => joint.0.motor-pos-fb
 net x-index-enable joint.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.03.index-enable
 
 net home-x => joint.0.home-sw-in
-net home-x => joint.0.neg-lim-sw-in
-net home-x => joint.0.pos-lim-sw-in
+# End switches (x-neg-lim / x-pos-lim) are wired in io.hal
 
 #*******************
 #  AXIS Z  (joint 1, analogout1, encoder 04)
@@ -101,18 +100,18 @@ net z-pos-fb => joint.1.motor-pos-fb
 net z-index-enable joint.1.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.04.index-enable
 
 net home-z => joint.1.home-sw-in
-net home-z => joint.1.neg-lim-sw-in
-net home-z => joint.1.pos-lim-sw-in
+# End switches (z-neg-lim / z-pos-lim) are wired in io.hal
 
 #*******************
-#  SPINDLE (analogout2 magnitude, encoder 05)
+#  SPINDLE (analogout5, signed: sign = direction; encoder 05)
 #*******************
 
-setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-scalemax [SPINDLE_0]OUTPUT_SCALE
-setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-minlim   [SPINDLE_0]OUTPUT_MIN_LIMIT
-setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-maxlim   [SPINDLE_0]OUTPUT_MAX_LIMIT
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout5-scalemax [SPINDLE_0]OUTPUT_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout5-minlim   [SPINDLE_0]OUTPUT_MIN_LIMIT
+setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout5-maxlim   [SPINDLE_0]OUTPUT_MAX_LIMIT
 
-net spindle-vel-cmd-rpm-abs spindle.0.speed-out-abs => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2
+net spindle-vel-cmd-rpm     spindle.0.speed-out     => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout5
+net spindle-vel-cmd-rpm-abs spindle.0.speed-out-abs  # panel display
 net spindle-enable          spindle.0.on
 
 # encoder scale = counts/rev, so position = revs and velocity = rev/s

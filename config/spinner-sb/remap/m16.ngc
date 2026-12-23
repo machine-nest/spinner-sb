@@ -1,0 +1,18 @@
+; M16: tailstock back (release).
+; Remapped in spinner-sb.ini: REMAP = M16 modalgroup=10 ngc=m16
+; Pulses motion.digital-out-04 (resets the tailstock latch, io.hal), then waits for the cylinder.
+
+o<m16> sub
+
+  ; preview / verify: nothing to do
+  o10 if [#<_task> EQ 0]
+    o<m16> return [0]
+  o10 endif
+
+  M64 P4
+  G4 P0.2
+  M65 P4
+  G4 P[#<_ini[PNEUMATICS]TAILSTOCK_TIME>]
+
+o<m16> endsub [0]
+M2

@@ -1,0 +1,18 @@
+; M69: clamp the spindle collet (Schaublin W25 draw collet).
+; Remapped in spinner-sb.ini: REMAP = M69 modalgroup=10 ngc=m69
+; Pulses motion.digital-out-00 (sets the collet latch, io.hal), then waits for the cylinder.
+
+o<m69> sub
+
+  ; preview / verify: nothing to do
+  o10 if [#<_task> EQ 0]
+    o<m69> return [0]
+  o10 endif
+
+  M64 P0
+  G4 P0.2
+  M65 P0
+  G4 P[#<_ini[PNEUMATICS]CLAMP_TIME>]
+
+o<m69> endsub [0]
+M2

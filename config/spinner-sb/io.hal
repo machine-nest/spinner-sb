@@ -1,45 +1,114 @@
-# Digital I/O on 7i77 (7i77.1.0). Pin numbers are provisional: match to actual wiring.
+# Digital I/O on the 7i77 (7i77.1.0), mapped after doc/Spinner_SB_Mesa_7i77_Ein_Ausgaenge_Relais.pdf
+# (pages 1-3). Terminals: TB8 = IN00-15 / OUT00-07, TB7 = IN16-31 / OUT08-15. The PDF is a planning
+# proposal, the wiring and signal polarity are unverified: check each input with `halshow` first.
+# The 7i77 is not a safety device: the hardware e-stop circuit (PNOZ, 10K1-10K4, 5K1) stays as is.
 
-loadrt and2 count=7
-loadrt or2  names=collet-set-or,collet-set-or2,collet-reset-or,tailstock-set-or,tailstock-set-or2,tailstock-reset-or,lube-or
-loadrt not  names=collet-spindle-off
+loadrt and2 names=estop-and,collet-unclamp-gate,collet-reset-gate,collet-clamp-drv-and,collet-unclamp-drv-and,collet-btn-clamp,collet-btn-unclamp,tailstock-fwd-drv-and,tailstock-ret-drv-and
+loadrt or2  names=collet-set-or,collet-set-or2,collet-set-or3,collet-reset-or,collet-reset-or2,tailstock-set-or,tailstock-set-or2,tailstock-reset-or,lube-or
+loadrt not  names=collet-spindle-off,cycle-stop-lamp,door-open-lamp
 loadrt flipflop names=collet-latch,tailstock-latch
-addf and2.0 servo-thread
-addf and2.1 servo-thread
-addf and2.2 servo-thread
-addf and2.3 servo-thread
-addf and2.4 servo-thread
-addf and2.5 servo-thread
-addf and2.6 servo-thread
+loadrt debounce cfg=1
+loadrt oneshot names=collet-toggle-os
+
+# Function order matters for the one-cycle toggle pulse: debounce, oneshot, gates, latch last.
+addf debounce.0 servo-thread
+addf collet-toggle-os servo-thread
+addf estop-and servo-thread
+addf collet-spindle-off servo-thread
+addf cycle-stop-lamp servo-thread
+addf door-open-lamp servo-thread
+addf collet-unclamp-gate servo-thread
+addf collet-btn-clamp servo-thread
+addf collet-btn-unclamp servo-thread
 addf collet-set-or servo-thread
 addf collet-set-or2 servo-thread
+addf collet-set-or3 servo-thread
 addf collet-reset-or servo-thread
+addf collet-reset-or2 servo-thread
+addf collet-reset-gate servo-thread
+addf collet-latch servo-thread
+addf collet-clamp-drv-and servo-thread
+addf collet-unclamp-drv-and servo-thread
 addf tailstock-set-or servo-thread
 addf tailstock-set-or2 servo-thread
 addf tailstock-reset-or servo-thread
-addf lube-or servo-thread
-addf collet-spindle-off servo-thread
-addf collet-latch servo-thread
 addf tailstock-latch servo-thread
+addf tailstock-fwd-drv-and servo-thread
+addf tailstock-ret-drv-and servo-thread
+addf lube-or servo-thread
 
-# --- ESTOP: software user-enable AND hardware estop chain OK ---
-net estop-user    iocontrol.0.user-enable-out => and2.0.in0
-net estop-hw-ok   hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-00 => and2.0.in1
-net estop-ok      and2.0.out => iocontrol.0.emc-enable-in
+#*******************
+#  INPUTS
+#*******************
 
-# --- Drive/power enable relay ---
-net machine-is-enabled hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-00
+# --- IN00 Not-Aus Rueckmeldung (PNOZ): software enable AND hardware chain OK ---
+net estop-user    iocontrol.0.user-enable-out => estop-and.in0
+net estop-hw-ok   hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-00 => estop-and.in1
+net estop-ok      estop-and.out => iocontrol.0.emc-enable-in
 
-# --- Home switches (NC, inverted) ---
-net home-x hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-01-not
-net home-z hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-02-not
+# --- IN01 NC-Start (panel + bed): cycle start ---
+net cycle-start-btn  hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-01 => halui.program.run
 
-# --- Spindle direction ---
-net spindle-fwd spindle.0.forward => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-01
-net spindle-rev spindle.0.reverse => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-02
+# --- IN02 Spannen / Loesen: toggles the collet (debounced, one-cycle pulse, see collet below) ---
+net collet-toggle-btn hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-02 => debounce.0.0.in
+setp debounce.0.delay 50
+net collet-toggle-deb debounce.0.0.out => collet-toggle-os.in
+setp collet-toggle-os.rising 1
+setp collet-toggle-os.falling 0
+# shorter than one servo period: the pulse is high for exactly one cycle
+setp collet-toggle-os.width 0.0005
 
-# --- Coolant ---
-net coolant-flood hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-03
+# --- Inputs without a function yet (named signals for halshow / later use) ---
+net clamp-mode-sel     hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-03 # Spannart innen / aussen
+net fault-ack-btn      hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-04 # FP Stoerung quittieren
+net edit-key           hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-05 # FP Edit
+net fuse-ok            hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-06 # Sicherungsueberwachung
+net drives-ready       hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-07 # Antriebe bereit (G0 BTB), level unchecked
+net fb-24v-a           hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-08 # 24 V Rueckmeldung
+net door-key-sw        hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-10 # FP Schluesselschalter Tuer, status only
+net part-count-reached hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-12 # Stueckzahl erreicht
+net fb-24v-b           hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-15 # 24 V Rueckmeldung
+net motor-overtemp     hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-26 # Motoruebertemperatur, signal type unchecked
+net m80-fb             hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-27 # reserved, counterpart unknown
+net m90-fb             hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-28 # reserved, counterpart unknown
+net spindle-index-fb   hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-31 # Spindelindexierung 11S4, unchecked
+# IN13 / IN14 occupied on the machine, function open. IN16-19 free.
+
+# --- G-code readable via M66 (motion.digital-in-NN) ---
+net air-pressure-ok    hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-09   => motion.digital-in-02 # Luftdruck
+net door-closed        hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-11   => motion.digital-in-03 door-open-lamp.in # Schutztuerkontakt, assumed closed = high
+net tailstock-front-sw hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-29   => motion.digital-in-00 # Reitstock vorn (M15, 11S2)
+net tailstock-back-sw  hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-30   => motion.digital-in-01 # Reitstock hinten (M16, 11S3)
+
+# --- IN20 / IN21 reference switches (assumed NC: high until actuated, so inverted) ---
+net home-x hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-20-not
+net home-z hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-21-not
+
+# --- IN22-IN25 emergency end switches (10K1-10K4 stay in the protective circuit). Assumed
+# NC loop: high = OK, low = tripped, so inverted. Wrong polarity shows as a limit active at start. ---
+net x-pos-lim hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-22-not => joint.0.pos-lim-sw-in
+net x-neg-lim hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-23-not => joint.0.neg-lim-sw-in
+net z-pos-lim hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-24-not => joint.1.pos-lim-sw-in
+net z-neg-lim hm2_[HOSTMOT2](BOARD).0.7i77.1.0.input-25-not => joint.1.neg-lim-sw-in
+
+#*******************
+#  OUTPUTS
+#*******************
+
+# --- OUT00-04 front panel lamps ---
+net cycle-running     halui.program.is-running => cycle-stop-lamp.in hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-01 # Zyklus Start lamp
+net cycle-stopped     cycle-stop-lamp.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-00 # Zyklus Stopp lamp: not running
+net estop-active      halui.estop.is-activated => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-03 # Stoerung lamp
+net door-open         door-open-lamp.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-04 # Tuer offen lamp
+# OUT02 Gespannt lamp: collet-clamped, below
+
+# --- OUT06 Kuehlmittel I (15K1, valve 6Y2; the pump runs via 6K1) ---
+net coolant-flood hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-06
+# --- OUT07 Spindelspuelung (15K2, valve 6Y3): mist output (M7) ---
+net coolant-mist  iocontrol.0.coolant-mist => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-07
+
+# OUT12 Spindelindexierung (15K5) is deliberately not driven: it also switches the spindle enable,
+# keep blocked until the interlock is checked. OUT13-15 free. B2.3 (15K3 clear-axes) has no Mesa output.
 
 # --- Pneumatics state memory ---
 # The valve state must survive a LinuxCNC restart / power cycle: pneu-state.py saves the latch states
@@ -49,37 +118,47 @@ net coolant-flood hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-03
 loadusr -Wn pneu ./pneu-state.py
 net pneu-ready pneu.ready
 
-# --- Collet clamp (Schaublin W25 draw collet, pneumatic) ---
-# Latching: clamp button / M69 sets, unclamp button / M10 resets (remap/m69.ngc, m10.ngc), state survives until the other is pressed.
-# Double-solenoid valve (documented machine: 14Y1 clamp M68 / 14Y2 unclamp M69, doc/sb_810t_schematics.md
+# --- Collet clamp (Schaublin W25 draw collet, pneumatic): OUT08 Spannen vor / OUT09 Spannen zurueck ---
+# Latching: clamp / unclamp from the panel buttons, the IN02 toggle button, M69 (set) or M10 (reset)
+# (remap/m69.ngc, m10.ngc). State survives until the opposite command.
+# Double-solenoid valve (documented machine: 14Y1 clamp / 14Y2 unclamp, doc/sb_810t_schematics.md
 # sheet 14.0; verify on this lathe): the latch drives both solenoids, exactly one energised once ready.
 # Pneumatics are independent of machine enable and e-stop: the latches keep their state and the buttons
 # keep working with the machine off / in e-stop (this config only; hardware must keep the valve supply on).
-# Unclamp is blocked while the spindle is commanded on OR still turning (measured rpm, spindle-stopped
-# from postgui.hal; unlinked = blocked), so an e-stop coast-down cannot open the collet.
+# Unclamp (any source) is blocked while the spindle is commanded on OR still turning (measured rpm,
+# spindle-stopped from postgui.hal; unlinked = blocked), so an e-stop coast-down cannot open the collet.
 net spindle-enable       => collet-spindle-off.in
-net collet-not-cmd       collet-spindle-off.out => and2.6.in0
-net spindle-stopped      => and2.6.in1
-net collet-unclamp-ok    and2.6.out => and2.1.in1
+net collet-not-cmd       collet-spindle-off.out => collet-unclamp-gate.in0
+net spindle-stopped      => collet-unclamp-gate.in1
+net collet-unclamp-ok    collet-unclamp-gate.out => collet-reset-gate.in1
+# reset sources: panel button, M10, IN02 toggle (when clamped)
 net collet-unclamp-btn   => collet-reset-or.in0
 net m10-release          motion.digital-out-01 => collet-reset-or.in1
-net collet-reset-req     collet-reset-or.out => and2.1.in0
-net collet-unclamp-req   and2.1.out => collet-latch.reset
+net collet-reset-req     collet-reset-or.out => collet-reset-or2.in0
+net collet-btn-unclamp-req collet-btn-unclamp.out => collet-reset-or2.in1
+net collet-reset-all     collet-reset-or2.out => collet-reset-gate.in0
+net collet-unclamp-req   collet-reset-gate.out => collet-latch.reset
+# set sources: panel button, restore at startup, M69, IN02 toggle (when unclamped)
 net collet-clamp-btn     => collet-set-or.in0
 net collet-restore       pneu.collet-restore => collet-set-or.in1
 net collet-set           collet-set-or.out => collet-set-or2.in0
 net m69-clamp            motion.digital-out-00 => collet-set-or2.in1
-net collet-set-all       collet-set-or2.out => collet-latch.set
-net collet-clamped       collet-latch.out => and2.2.in0 pneu.collet-fb
-net collet-unclamped     collet-latch.out-not => and2.3.in0
-net pneu-ready           => and2.2.in1 and2.3.in1
-net collet-clamp-drv     and2.2.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-04
-net collet-unclamp-drv   and2.3.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-05
+net collet-set-2         collet-set-or2.out => collet-set-or3.in0
+net collet-btn-clamp-req collet-btn-clamp.out => collet-set-or3.in1
+net collet-set-all       collet-set-or3.out => collet-latch.set
+# IN02 toggle: the one-cycle pulse acts according to the state before the press
+net collet-toggle-pulse  collet-toggle-os.out => collet-btn-clamp.in0 collet-btn-unclamp.in0
+net collet-clamped       collet-latch.out => collet-clamp-drv-and.in0 pneu.collet-fb collet-btn-unclamp.in1 hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-02
+net collet-unclamped     collet-latch.out-not => collet-unclamp-drv-and.in0 collet-btn-clamp.in1
+net pneu-ready           => collet-clamp-drv-and.in1 collet-unclamp-drv-and.in1
+net collet-clamp-drv     collet-clamp-drv-and.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-08
+net collet-unclamp-drv   collet-unclamp-drv-and.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-09
 
-# --- Tailstock (pneumatic) ---
+# --- Tailstock (pneumatic): OUT10 Reitstock vor / OUT11 Reitstock zurueck ---
 # Latching like the collet: forward button / M15 sets, retract button / M16 resets (remap/m15.ngc, m16.ngc).
-# Double-solenoid valve (documented machine: 15Y1 forward M15 / 15Y2 back M16, sheet 15.0; verify): the latch
-# drives both solenoids, exactly one energised once ready.
+# Double-solenoid valve (documented machine: 15Y1 forward / 15Y2 back, sheet 15.0; verify): the latch
+# drives both solenoids, exactly one energised once ready. End positions come back on IN29 / IN30
+# (tailstock-front-sw / tailstock-back-sw, also motion.digital-in-00 / 01).
 net tailstock-fwd-btn    => tailstock-set-or.in0
 net tailstock-restore    pneu.tailstock-restore => tailstock-set-or.in1
 net tailstock-set        tailstock-set-or.out => tailstock-set-or2.in0
@@ -88,18 +167,18 @@ net tailstock-set-all    tailstock-set-or2.out => tailstock-latch.set
 net tailstock-ret-btn    => tailstock-reset-or.in0
 net m16-ret              motion.digital-out-04 => tailstock-reset-or.in1
 net tailstock-reset-all  tailstock-reset-or.out => tailstock-latch.reset
-net tailstock-fwd        tailstock-latch.out => and2.4.in0 pneu.tailstock-fb
-net tailstock-ret        tailstock-latch.out-not => and2.5.in0
-net pneu-ready           => and2.4.in1 and2.5.in1
-net tailstock-fwd-drv    and2.4.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-06
-net tailstock-ret-drv    and2.5.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-07
+net tailstock-fwd        tailstock-latch.out => tailstock-fwd-drv-and.in0 pneu.tailstock-fb
+net tailstock-ret        tailstock-latch.out-not => tailstock-ret-drv-and.in0
+net pneu-ready           => tailstock-fwd-drv-and.in1 tailstock-ret-drv-and.in1
+net tailstock-fwd-drv    tailstock-fwd-drv-and.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-10
+net tailstock-ret-drv    tailstock-ret-drv-and.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-11
 
-# --- Grease impulse (M57 = remap/m57.ngc via motion.digital-out-02, plus automatic every [LUBE]DISTANCE
-# mm of X+Z travel from lube.py). Relay/pump output: provisional, original machine used A1.6 -> 14K1.
+# --- OUT05 Schmierimpuls (14K1, relay for 14Y7): M57 = remap/m57.ngc via motion.digital-out-02,
+# plus automatic every [LUBE]DISTANCE mm of X+Z travel from lube.py.
 loadusr -Wn lube ./lube.py
 net lube-x-pos           joint.0.pos-fb => lube.x-pos
 net lube-z-pos           joint.1.pos-fb => lube.z-pos
 net machine-is-enabled   => lube.enable
 net m57-grease           motion.digital-out-02 => lube-or.in0
 net lube-auto            lube.pulse => lube-or.in1
-net grease-out           lube-or.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-08
+net grease-out           lube-or.out => hm2_[HOSTMOT2](BOARD).0.7i77.1.0.output-05

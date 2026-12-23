@@ -1,0 +1,18 @@
+; M15: tailstock forward (clamp the workpiece).
+; Remapped in spinner-sb.ini: REMAP = M15 modalgroup=10 ngc=m15
+; Pulses motion.digital-out-03 (sets the tailstock latch, io.hal), then waits for the cylinder.
+
+o<m15> sub
+
+  ; preview / verify: nothing to do
+  o10 if [#<_task> EQ 0]
+    o<m15> return [0]
+  o10 endif
+
+  M64 P3
+  G4 P0.2
+  M65 P3
+  G4 P[#<_ini[PNEUMATICS]TAILSTOCK_TIME>]
+
+o<m15> endsub [0]
+M2

@@ -1,0 +1,23 @@
+; M10: release the spindle collet.
+; Remapped in spinner-sb.ini: REMAP = M10 modalgroup=10 ngc=m10
+; Pulses motion.digital-out-01 (resets the collet latch, io.hal). The latch ignores it while the
+; spindle is commanded on or turning (HAL signal collet-unclamp-ok), so refuse and abort in that case.
+
+o<m10> sub
+
+  ; preview / verify: nothing to do
+  o10 if [#<_task> EQ 0]
+    o<m10> return [0]
+  o10 endif
+
+  o20 if [#<_hal[collet-unclamp-ok]> EQ 0]
+    (abort, M10 refused: spindle is on or still turning)
+  o20 endif
+
+  M64 P1
+  G4 P0.2
+  M65 P1
+  G4 P[#<_ini[PNEUMATICS]CLAMP_TIME>]
+
+o<m10> endsub [0]
+M2
