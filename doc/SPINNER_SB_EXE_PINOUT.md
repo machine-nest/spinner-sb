@@ -20,7 +20,7 @@ Component side as photographed in IMG_0893.jpeg
 
 ## EXE output to Mesa 7i77
 
-Each EXE feeds one 7i77 encoder channel. The 7i77 on sserial port 1 provides encoders 3 to 5 on **TB4** (24 pins, three 8-pin plugs). The physical axis assigned to each EXE is still to be verified. Provisional assignment from `config/spinner-sb/`: X = encoder 3, Z = encoder 4, spindle = encoder 5 (not an EXE, separate device).
+Each EXE feeds one 7i77 encoder channel. The 7i77 on sserial port 1 provides encoders 3 to 5 on **TB4** (24 pins, three 8-pin plugs). Measured on the machine (2026-12-17): X = encoder 0, Z = encoder 1, spindle = encoder 2, hand wheel = encoder 3. The TB4 terminal numbers below were written for encoders 3 to 5; check them against the 7i77 manual for channels 0 to 2.
 
 | EXE contact | Siemens function | X: enc 3 (TB4) | Z: enc 4 (TB4) |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Leave /QA, /QB and /IDX unconnected (X: TB4-2/5/8, Z: TB4-10/13/16). Spindle enc
 
 TTL input threshold is about 1.4 to 1.8 V, which suits the EXE TTL outputs. Count rate limit is about 2 MHz with default firmware. Check this against scale speed and interpolation (5x or 10x EXE): peak edge rate = max feed / scale pitch * interpolation * 4.
 
-**HAL side:** these channels are `hm2_7i80.0.encoder.03` (X) and `.04` (Z) in `config/spinner-sb/spinner-sb.hal`. Wire the index to `index-enable` only after the reference pulse is verified. If the EXE reference output is not a clean once-per-rev style index, homing uses the home switch and `HOME_USE_INDEX = NO` (the current setting).
+**HAL side:** these channels are `hm2_7i80.0.encoder.00` (X) and `.01` (Z) in `config/spinner-sb/spinner-sb.hal`. Wire the index to `index-enable` only after the reference pulse is verified. If the EXE reference output is not a clean once-per-rev style index, homing uses the home switch and `HOME_USE_INDEX = NO` (the current setting).
 
 ## Spindle encoder (AMI Elektronik 100/3) to 7i77 encoder 5
 
@@ -95,7 +95,7 @@ Record the result here once measured:
 1. **Power off, EXE disconnected.** Check header pin 5 against SN74LS04N pin 7 (logic GND). Pin 14 of that IC is VCC. Record resistance relative to shorted probe leads. A continuity check identifies a net, not the current rating of a supply path.
 2. **Photo-based trace hypotheses.** Check header 1 to SN74LS11N pin 2 and header 2 to SN74LS11N pin 1. These IC pins are gate inputs on the suspected A/B nets. Continuity would support the orientation. Only a waveform test establishes the signals present.
 3. **Known original power arrangement, drives inhibited, Mesa disconnected.** With a suitable probe and verified reference, check A and B for TTL square waves about 90° apart during motion. The leading channel should swap on reversal. Check R for a short pulse while crossing a reference mark. Record signal levels and index polarity for each board.
-4. **LinuxCNC feedback-only test.** With drives disabled, watch `halcmd show pin hm2_7i80.0.encoder.03.rawcounts` (and `.04`) while moving the slide by hand. Verify which axis changes each counter, count direction, counts per millimetre of physical slide travel and reference repeatability before closing the position loop. Investigate the polarity and interface of the pin 4 fault signal before relying on scale feedback in operation.
+4. **LinuxCNC feedback-only test.** With drives disabled, watch `halcmd show pin hm2_7i80.0.encoder.00.rawcounts` (and `.01`) while moving the slide by hand. Verify which axis changes each counter, count direction, counts per millimetre of physical slide travel and reference repeatability before closing the position loop. Investigate the polarity and interface of the pin 4 fault signal before relying on scale feedback in operation.
 
 ## Configuration assumptions to keep open
 

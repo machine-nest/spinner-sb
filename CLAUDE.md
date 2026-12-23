@@ -30,7 +30,7 @@ machine's kinematics.
 - Tool table is lathe style (X/Z offsets, tool orientation), not mill length offsets.
 - Hardware: Mesa 7i80DB (ethernet) + 7i77 on sserial port 1. Analog +-10V servo drives for X/Z, 0-10V spindle
   drive, quadrature encoders. LinuxCNC closes the position loop with `pid`.
-- Pin map: X = `analogout0`/`encoder.03`, Z = `analogout1`/`encoder.04`, spindle = `analogout2`/`encoder.05`.
+- Pin map: X = `analogout0`/`encoder.00`, Z = `analogout1`/`encoder.01`, spindle = `analogout2`/`encoder.02`.
   Digital I/O pin numbers in `io.hal` are provisional until checked against the wiring.
 - `OUTPUT_SCALE` = axis velocity (units/s) at full 10 V, `ENCODER_SCALE` = counts per unit (x4); both derive
   from `doc/kinematics.md`. Wrong sign on either causes runaway, so verify direction with drives disabled first.
