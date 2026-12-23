@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Spinner SB-CNC: PyVCP panel (AXIS, [DISPLAY] PYVCP), wired in postgui.hal.
-  Spindle speed bars: commanded and measured (encoder 05), 0..6000 rpm (motor rpm).
+  Spindle speed bars: commanded and measured (encoder 02), 0..6000 rpm (motor rpm).
   Bars: canvas_height < bar_height + 10 hides the min/max labels; the value is shown inside the bar.
 -->
 <pyvcp>

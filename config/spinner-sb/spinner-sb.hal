@@ -15,7 +15,7 @@ addf pid.z.do-pid-calcs             servo-thread
 addf hm2_[HOSTMOT2](BOARD).0.write  servo-thread
 
 #*******************
-#  AXIS X  (joint 0, analogout0, encoder 03)
+#  AXIS X  (joint 0, analogout0, encoder 00)
 #*******************
 
 setp pid.x.Pgain     [JOINT_0]P
@@ -45,23 +45,23 @@ net x-enable     joint.0.amp-enable-out
 # analogena enables all 7i77 analog outputs
 net x-enable  => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogena
 
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.counter-mode 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.filter 1
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-mask 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.index-mask-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.03.scale [JOINT_0]ENCODER_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.00.scale [JOINT_0]ENCODER_SCALE
 
-net x-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.03.position
+net x-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.00.position
 net x-pos-fb => joint.0.motor-pos-fb
-net x-index-enable joint.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.03.index-enable
+net x-index-enable joint.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.00.index-enable
 
 net home-x => joint.0.home-sw-in
-net home-x => joint.0.neg-lim-sw-in
-net home-x => joint.0.pos-lim-sw-in
+net lim-x-neg => joint.0.neg-lim-sw-in
+net lim-x-pos => joint.0.pos-lim-sw-in
 
 #*******************
-#  AXIS Z  (joint 1, analogout1, encoder 04)
+#  AXIS Z  (joint 1, analogout1, encoder 01)
 #*******************
 
 setp pid.z.Pgain     [JOINT_1]P
@@ -89,23 +89,23 @@ net z-output  => hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout1
 net z-pos-cmd    joint.1.motor-pos-cmd
 net z-enable     joint.1.amp-enable-out
 
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.counter-mode 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.filter 1
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-mask 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.index-mask-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.04.scale [JOINT_1]ENCODER_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.01.scale [JOINT_1]ENCODER_SCALE
 
-net z-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.04.position
+net z-pos-fb <= hm2_[HOSTMOT2](BOARD).0.encoder.01.position
 net z-pos-fb => joint.1.motor-pos-fb
-net z-index-enable joint.1.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.04.index-enable
+net z-index-enable joint.1.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.01.index-enable
 
 net home-z => joint.1.home-sw-in
-net home-z => joint.1.neg-lim-sw-in
-net home-z => joint.1.pos-lim-sw-in
+net lim-z-neg => joint.1.neg-lim-sw-in
+net lim-z-pos => joint.1.pos-lim-sw-in
 
 #*******************
-#  SPINDLE (analogout2 magnitude, encoder 05)
+#  SPINDLE (analogout2 magnitude, encoder 02)
 #*******************
 
 setp hm2_[HOSTMOT2](BOARD).0.7i77.1.1.analogout2-scalemax [SPINDLE_0]OUTPUT_SCALE
@@ -116,18 +116,18 @@ net spindle-vel-cmd-rpm-abs spindle.0.speed-out-abs => hm2_[HOSTMOT2](BOARD).0.7
 net spindle-enable          spindle.0.on
 
 # encoder scale = counts/rev, so position = revs and velocity = rev/s
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.counter-mode 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.filter 1
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-mask 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.index-mask-invert 0
-setp hm2_[HOSTMOT2](BOARD).0.encoder.05.scale [SPINDLE_0]ENCODER_SCALE
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.counter-mode 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.filter 1
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.index-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.index-mask 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.index-mask-invert 0
+setp hm2_[HOSTMOT2](BOARD).0.encoder.02.scale [SPINDLE_0]ENCODER_SCALE
 
-net spindle-revs         <= hm2_[HOSTMOT2](BOARD).0.encoder.05.position
+net spindle-revs         <= hm2_[HOSTMOT2](BOARD).0.encoder.02.position
 net spindle-revs         => spindle.0.revs
-net spindle-vel-fb-rps   <= hm2_[HOSTMOT2](BOARD).0.encoder.05.velocity
+net spindle-vel-fb-rps   <= hm2_[HOSTMOT2](BOARD).0.encoder.02.velocity
 net spindle-vel-fb-rps   => spindle.0.speed-in
-net spindle-index-enable spindle.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.05.index-enable
+net spindle-index-enable spindle.0.index-enable <=> hm2_[HOSTMOT2](BOARD).0.encoder.02.index-enable
 net spindle-at-speed     => spindle.0.at-speed
 sets spindle-at-speed true
 

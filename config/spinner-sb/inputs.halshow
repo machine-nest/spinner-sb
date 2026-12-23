@@ -1,0 +1,56 @@
+# halshow watch list: all 7i77 field inputs and encoder inputs.
+# Use: halshow inputs.halshow   (LinuxCNC must be running)
+# In use (io.hal, all NC): input-00 estop-hw-ok, input-20 home-x, input-21 home-z, input-22/23 X-/X+ limit, input-24/26 Z-/Z+ limit.
+pin+hm2_7i80.0.7i77.1.0.input-00
+pin+hm2_7i80.0.7i77.1.0.input-01
+pin+hm2_7i80.0.7i77.1.0.input-02
+pin+hm2_7i80.0.7i77.1.0.input-03
+pin+hm2_7i80.0.7i77.1.0.input-04
+pin+hm2_7i80.0.7i77.1.0.input-05
+pin+hm2_7i80.0.7i77.1.0.input-06
+pin+hm2_7i80.0.7i77.1.0.input-07
+pin+hm2_7i80.0.7i77.1.0.input-08
+pin+hm2_7i80.0.7i77.1.0.input-09
+pin+hm2_7i80.0.7i77.1.0.input-10
+pin+hm2_7i80.0.7i77.1.0.input-11
+pin+hm2_7i80.0.7i77.1.0.input-12
+pin+hm2_7i80.0.7i77.1.0.input-13
+pin+hm2_7i80.0.7i77.1.0.input-14
+pin+hm2_7i80.0.7i77.1.0.input-15
+pin+hm2_7i80.0.7i77.1.0.input-16
+pin+hm2_7i80.0.7i77.1.0.input-17
+pin+hm2_7i80.0.7i77.1.0.input-18
+pin+hm2_7i80.0.7i77.1.0.input-19
+pin+hm2_7i80.0.7i77.1.0.input-20
+pin+hm2_7i80.0.7i77.1.0.input-21
+pin+hm2_7i80.0.7i77.1.0.input-22
+pin+hm2_7i80.0.7i77.1.0.input-23
+pin+hm2_7i80.0.7i77.1.0.input-24
+pin+hm2_7i80.0.7i77.1.0.input-25
+pin+hm2_7i80.0.7i77.1.0.input-26
+pin+hm2_7i80.0.7i77.1.0.input-27
+pin+hm2_7i80.0.7i77.1.0.input-28
+pin+hm2_7i80.0.7i77.1.0.input-29
+pin+hm2_7i80.0.7i77.1.0.input-30
+pin+hm2_7i80.0.7i77.1.0.input-31
+# Encoders: 00 X, 01 Z, 02 spindle, 03 hand wheel
+pin+hm2_7i80.0.encoder.00.input-a
+pin+hm2_7i80.0.encoder.00.input-b
+pin+hm2_7i80.0.encoder.00.input-index
+pin+hm2_7i80.0.encoder.00.rawcounts
+pin+hm2_7i80.0.encoder.00.quad-error
+pin+hm2_7i80.0.encoder.01.input-a
+pin+hm2_7i80.0.encoder.01.input-b
+pin+hm2_7i80.0.encoder.01.input-index
+pin+hm2_7i80.0.encoder.01.rawcounts
+pin+hm2_7i80.0.encoder.01.quad-error
+pin+hm2_7i80.0.encoder.02.input-a
+pin+hm2_7i80.0.encoder.02.input-b
+pin+hm2_7i80.0.encoder.02.input-index
+pin+hm2_7i80.0.encoder.02.rawcounts
+pin+hm2_7i80.0.encoder.02.quad-error
+pin+hm2_7i80.0.encoder.03.input-a
+pin+hm2_7i80.0.encoder.03.input-b
+pin+hm2_7i80.0.encoder.03.input-index
+pin+hm2_7i80.0.encoder.03.rawcounts
+pin+hm2_7i80.0.encoder.03.quad-error

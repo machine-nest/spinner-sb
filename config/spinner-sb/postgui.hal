@@ -1,7 +1,7 @@
 # Postgui HAL: wires the PyVCP panel (panel.xml, component "pyvcp"). Runs after AXIS
 # has started, since the pyvcp.* pins don't exist before.
 
-# Spindle speed display. Measured: encoder 05 velocity (rev/s, see spinner-sb.hal) * 60, abs, so
+# Spindle speed display. Measured: encoder 02 velocity (rev/s, see spinner-sb.hal) * 60, abs, so
 # reverse (M4) shows positive. Commanded: the abs rpm signal feeding the 7i77 analog out.
 loadrt scale names=spindle-rpm-scale
 loadrt abs   names=spindle-rpm-abs

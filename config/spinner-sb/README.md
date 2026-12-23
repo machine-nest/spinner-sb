@@ -7,11 +7,14 @@ Launch: `linuxcnc spinner-sb.ini`
 
 | Function | 7i77 / FPGA |
 |-|-|
-| X drive | `7i77.1.1.analogout0`, `encoder.03` |
-| Z drive | `7i77.1.1.analogout1`, `encoder.04` |
-| Spindle speed | `7i77.1.1.analogout2`, `encoder.05` (index for threading) |
+| X drive | `7i77.1.1.analogout0`, `encoder.00` |
+| Z drive | `7i77.1.1.analogout1`, `encoder.01` |
+| Spindle speed | `7i77.1.1.analogout2`, `encoder.02` (index for threading) |
+| Hand wheel (MPG) | `encoder.03` (not wired in HAL yet) |
 | Estop chain OK | `7i77.1.0.input-00` |
-| Home X / Z | `input-01` / `input-02` (NC) |
+| Home X / Z | `input-20` / `input-21` (NC) |
+| Limit X- / X+ | `input-22` / `input-23` (NC) |
+| Limit Z- / Z+ | `input-24` / `input-26` (NC) |
 | Drive enable | `output-00` |
 | Spindle fwd / rev | `output-01` / `output-02` |
 | Flood | `output-03` |
@@ -27,3 +30,6 @@ M-codes (remap/, via `motion.digital-out-NN` pulses into the latches in io.hal):
 (refused with an abort while the spindle is on or turning), M15 tailstock forward, M16 tailstock back, M57 grease impulse.
 Grease also runs automatically: `lube.py` pulses 0.5 s every 40 m of X+Z travel
 ([LUBE] in the INI), remembers the distance in `lube.state` (git-ignored).
+
+I/O monitor (from this directory, LinuxCNC running): `halshow inputs.halshow` (all 7i77 inputs, encoders 00..03),
+`halshow outputs.halshow` (all 7i77 digital and analog outputs).
